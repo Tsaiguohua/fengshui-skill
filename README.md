@@ -1,6 +1,6 @@
 # fengshui-skill
 
-> 实景形家风水勘测与选址 Agent Skill（严格基于 96 个实景科普视频体系整理，遵循 `SKILL.md` 渐进式披露规范）
+> 实景形家风水勘测与选址 Agent Skill
 >
 > A Chinese real-scene Feng Shui assessment & site-selection Agent Skill distilled strictly from 96 curated field-analysis videos, structured with progressive disclosure (`SKILL.md` + `references/`).
 
@@ -8,7 +8,7 @@
 
 ## 核心特色
 
-- **严格忠于视频原貌**：知识体系全部提炼自作者**“李清水”**（不同时期账号水印：北京福居 / 清水福居 / 清水紫薇-地理 / 北京福居文化馆 / 自然李清水 / 形家李清水）公开发布的 **96 个独立实景风水科普视频**（原 98 个文件经 SHA256 校验去重 2 个完全一致副本）。
+- **严格忠于视频原貌**：知识体系全部提炼自作者**“李清水”**（不同时期账号水印：北京福居 / 清水福居 / 清水紫薇-地理 / 北京福居文化馆 / 自然李清水 / 形家李清水）公开发布的 **96 个独立实景风水科普视频**。
 - **零外部体系混杂**：绝不从外部网络或通用知识库凭空拼凑视频未提及的玄空飞星、八宅游年、罗盘二十四山理气或通用化煞物。
 - **逐条可溯源**：每条判断依据、吉凶断语与操作建议均标注原始视频文件名，方便回查核对；对视频仅指出避坑而未给出化解方案的格局，如实声明不编造化解法。
 - **渐进式披露（Progressive Disclosure）**：主文件 [SKILL.md](./SKILL.md) 保持精炼，仅在匹配具体场景时按路由表按需加载 `references/` 下的专题文档，节省上下文窗口。
