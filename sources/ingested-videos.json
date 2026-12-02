@@ -1,0 +1,1187 @@
+{
+  "schema_version": 1,
+  "description": "后台增量入库去重账本（日常看风水不加载，仅在新增视频提取前按 SHA256 去重）",
+  "total_unique_sources": 96,
+  "schools_summary": [
+    {
+      "school": "实景形家",
+      "teacher": "李清水",
+      "count": 96
+    }
+  ],
+  "entries": [
+    {
+      "sha256": "74b6a031038b7515275f7d8d379383c5a26fc205c9c286ce1fff97ae133165da",
+      "filename": "“不宜动土”不跟你闹玩！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md"
+      ],
+      "summary": "通过餐馆门前动土导致关门及社会新闻案例，讲解门前明堂与青龙侧动土的忌讳、象意吉凶及《葬经》土气原理。"
+    },
+    {
+      "sha256": "4ba2fd431e103d6f73c5e15b1beac8950a3f6cfab5f7408b25dadb9f3be78594",
+      "filename": "【风水科普】中国结的象意.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "bedroom-items-and-decor.md"
+      ],
+      "summary": "通过客户卧室实景案例讲解“把床当作人”及床头挂中国结的“象意”与心脑血管、高血压等健康问题的对应关系"
+    },
+    {
+      "sha256": "7238b29d4211dac3c932a131349f9c0756b861e5d8c54bb9d498336934b1e13e",
+      "filename": "【风水科普】单独放置石头和树木可拟人.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md"
+      ],
+      "summary": "通过下坡路冲处单独放置的大石头及锯齿状矮墙案例，讲解石头拟人化受冲与“缝针的象”隐患，提示石头和树木最好不要单独放置。"
+    },
+    {
+      "sha256": "f0c0a0b19120fb55e1c93d3a5468415b09c61664bd24d350975b584066273ee8",
+      "filename": "【风水科普】吃饭的地方要和谐.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "doors-and-interior-layout.md"
+      ],
+      "summary": "实景勘测德州一名总与老公吵架的客户住宅，指出其半圆形马赛克餐区墙、沙发背靠绿墙挂花瓶画及客厅满墙花壁纸导致男人桃花旺等问题并建议调整。"
+    },
+    {
+      "sha256": "3a99ed44003687667fa4adf8551be233847fc1323e4af1b16c109d53d07559cc",
+      "filename": "【风水科普】后靠的重要性.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md"
+      ],
+      "summary": "以江西赣州一处自挖小土山作后靠的农房为例，讲解房屋后靠及屋后忌讳见水（背水）的风水影响。"
+    },
+    {
+      "sha256": "e3abe3ae0a7393cb8dc603b6df514ef0749c73a79d557837d952d3a66df9979a",
+      "filename": "【风水科普】地下车库在窗外.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md"
+      ],
+      "summary": "作者在山东济南实地勘察高楼窗外格局，分析龙边拜堂水与屋脊冲、楼下分叉路及虎侧高楼压迫与地下车库黑洞带来的因官非破财之象，结尾附带探店把子肉日常。"
+    },
+    {
+      "sha256": "0350c135bd20a3e4f5828b64a11508f578225becbd162736ddce989daae775ba",
+      "filename": "【风水科普】大型无规则摆件断舍离.mp4",
+      "duplicate_aliases": [
+        "【风水科普】大型无规则摆件断舍离 (1).mp4"
+      ],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "bedroom-items-and-decor.md"
+      ],
+      "summary": "室内大型枯木与根雕等不规则摆件的形家象意、健康病灶及生活压力影响科普"
+    },
+    {
+      "sha256": "3dc1dc037d9e5b90efaf560a6f53868ba9cf5c4c03d691b645b53899f1b3a0c0",
+      "filename": "【风水科普】将台门.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md"
+      ],
+      "summary": "科普“官帽顶”门楼中的“文官门”与“将台门”区分及将台门的建筑形制象意"
+    },
+    {
+      "sha256": "c41cd38c1287a8076567304689522ab855f94543eec910d29ca07d79d8c1c76f",
+      "filename": "【风水科普】屋檐收水.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md"
+      ],
+      "summary": "通过对比屋檐雨水直接飞出墙外与加槽框住收水两种格局，讲解“水为财”对守财能力与家庭花销习惯（阔绰或节俭）的影响。"
+    },
+    {
+      "sha256": "f38827d3660022b92bd77f98f01fa2fa6e6a2be504ad2784d024f8f3c0f0ae62",
+      "filename": "【风水科普】屋脊冲.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md"
+      ],
+      "summary": "实景勘察客户客厅窗外枯萎植物导致家人生病，以及窗外两个“屋脊冲”导致婚姻不顺的形煞判断。"
+    },
+    {
+      "sha256": "ff37bd4bd3e272d6e7031b29e4552152b59a92ae09b52647339be12aee5c2bcc",
+      "filename": "【风水科普】房体不要搞特殊！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md"
+      ],
+      "summary": "商业选房时讲解外立面“人位缺失、表面坑坑洼洼”的特殊异形写字楼对钱款回收与内部员工忠诚度的负面影响"
+    },
+    {
+      "sha256": "e6bf9957ab9cf56dda186e6e14e65163354d6ea07bc41efda074953a8cb166d9",
+      "filename": "【风水科普】拴马桩的具体用法.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md",
+        "doors-and-interior-layout.md",
+        "external-environment-and-site.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "本视频共40秒，先以夜间西安钟楼“重檐三滴水”作引并留下“三生什么、水是什么”的思考题；随后实拍两家商铺门口拴马桩误用案例：第一家“陕西名小吃”门前明堂较好，却在向外看的左边并排立了6只拴马桩形成“自己拴自己、寸步难行”，且门口石鼓太极点旁摆两盆大绿萝导致店主与客人均不舒坦；第二家新开业店铺门前拴马桩还系着大红花，老板便因有事长期未营业，说明“东西是好东西，也得让它归位”；最后以白底手绘图示范普通餐馆以店头门朝方向定左“龙”右“虎”，但视频在刚定出方位时结束，未讲完拴马桩具体摆放方法。"
+    },
+    {
+      "sha256": "c577456c71f875c49757281be9a788ac8a57c97ed0f8629995aa103c0f0e4458",
+      "filename": "【风水科普】楼梯的讲究.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "doors-and-interior-layout.md"
+      ],
+      "summary": "赴河北沧州新房实地看风水：提出选房优先于装修调解，并指出厨房在楼梯下方及窗外对面楼斜向（左宽右窄）两处问题。"
+    },
+    {
+      "sha256": "54295879d0d7bc513fb9fabb704587db02e7614efb401ba85c9b72dcf327a13f",
+      "filename": "【风水科普】电箱的论断.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md"
+      ],
+      "summary": "小区及商业区电箱的建筑装饰隐蔽处理与位置距离不当带来的健康影响"
+    },
+    {
+      "sha256": "94ce4fccce99d0994cde9354e0cabbac18efb3038a0d9898bae5853a7c2bc2fa",
+      "filename": "【风水科普】船煞.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md"
+      ],
+      "summary": "通过广元实地案例科普屋顶单独加建雨棚形成“船煞”（形煞）的形态特征及不良应验"
+    },
+    {
+      "sha256": "9d198fcde7504bc0734979e144d7d1fce25c3ba650c3fd2b4b957759bc3461bc",
+      "filename": "【风水科普】门对电梯.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "doors-and-interior-layout.md"
+      ],
+      "summary": "入户门正对电梯的三大常见危害及门旁消防栓的警示含义"
+    },
+    {
+      "sha256": "879be017f57ed2ff57edc141771ef9bebc4c40e285a2a0b4622b72aa066cc4af",
+      "filename": "【风水科普】风水师上门遇到捉交替二手房.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "special-scenarios-and-selection.md"
+      ],
+      "summary": "风水师赴天津勘察二手别墅时，结合三楼窗台泰山石敢当、外局及屋内原封不动的全套生活用品，判断原房主系逃走并警示此类“捉交替”房屋绝对不能碰。"
+    },
+    {
+      "sha256": "93985f54608901dace56f298e9f807450f4aed795165c75a7cfbd29cd9965ca4",
+      "filename": "业主听了惊呆了，全应验！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md",
+        "doors-and-interior-layout.md"
+      ],
+      "summary": "基于“人屋一体”与象意呼应法则，解析室内坏旧大件、墙体漏水开洞、外局红顶与心脏造型及门口“安全出口”牌对居住者健康运势的影响"
+    },
+    {
+      "sha256": "134f54919531fdb4e2ef3cc9644bcb0bd67906d7c95dc05fffc7c7eec42dec7e",
+      "filename": "业主差点被蒙了！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "special-scenarios-and-selection.md",
+        "doors-and-interior-layout.md",
+        "external-environment-and-site.md",
+        "bedroom-items-and-decor.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "本期为二手房实地勘察避坑案例（业主差点被中介和房东的话术蒙蔽）。视频逐一剖析该看似宽敞明亮、附带露台的已装修二手房背后的诸多形家硬伤：入户门有细长“房梁穿门”冲射且门左紧邻楼梯，室内灶台格局与门口一致、结合房屋后侧外局共同指向女性承压付出且男性失位；次卧白家具过多导致正向积蓄困难且不利心脑血管老人；客厅赠送的露台正对外局“高低切”（左侧高大自己切向右侧）与下方下坡流出；主卧正对“天堑”且曾经过厕所改门但仍存在异形淋浴间。作者以此提醒买房选址须耳听为虚、眼见为实，警惕“越缺什么越展示什么”的包装话术，并引出自己开创的“自然法”空间法则理念。"
+    },
+    {
+      "sha256": "206d1696cc36a16df55473f09333a67c54da32104c0baa3f31f7e3749554a84f",
+      "filename": "业主窗外一条大长虫！装修要谨慎！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md",
+        "business-dining-and-office.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "李清水（北京福居）13:00吉时上门勘察北京海淀一处已进入装修阶段的租赁办公地。业主未先看风水便交定金签租约（违约需扣三个月押金），作者从窗边观察外局，指出明堂正下方屋顶有形似且色同“腾蛇”的红色弯曲图案，正值蛇年装修犹如太岁头上动土，且明年房运正好行至正下方位置；叠加右侧虎边“一地鸡毛”及该片区近两年地运不行，导致进退两难。视频未给化解方案，仅作避坑与识别警示。"
+    },
+    {
+      "sha256": "06e87f6ea5f1af5b71b61364bc3c3799f8f0758801ff6b1cf01446e08818514a",
+      "filename": "东玄人已开启大航海时代！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "special-scenarios-and-selection.md"
+      ],
+      "summary": "博主在乘坐高铁时以餐车车厢号、吧台饮水机与咖啡机为例现场演示立太极与后天八卦取象，并结合行动力与“7号车厢”彩蛋谈论学习玄学的缘分与实践。"
+    },
+    {
+      "sha256": "24aa34408b4262924805c13c8c57827453b04787af77d399f1c38c7b79d5e4d9",
+      "filename": "什么叫好？适配！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "core-principles-and-glossary.md",
+        "bedroom-items-and-decor.md",
+        "business-dining-and-office.md"
+      ],
+      "summary": "视频通过北京人行道树池盖板上的对称纹样（双龙戏珠、内外回字纹、角落天圆地方镂空图案），点出为官讲究长久稳定、阴阳平衡，故建筑与图案多呈对称特征；随后回应“能否将此类大富大贵图案照搬到自己家里”的问题，引用“德薄而位尊，智小而谋大，鲜不及矣”与“九层之台，起于累土”，阐明风水调理与器物图案选用的核心不在盲目求贵求大，而在于“归位与适配”——当前环境调得适配于自身便已超过很多人，德不配位反而不舒坦。"
+    },
+    {
+      "sha256": "3883669df4eecfac260701814320499109d2f98e8912efd28620b97997a4b3d1",
+      "filename": "住北京胡同，也得背债！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "doors-and-interior-layout.md",
+        "bedroom-items-and-decor.md",
+        "external-environment-and-site.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "作者实景勘察一套北京胡同住宅：室内发现进门即见大量竖条玻璃且呈三角形的厕所（断因钱财产生纠纷）、枯萎植物与药罐子、室内单独辟作仓库、接待区放龟背竹、凹壁面做隔板挂空调（警示如进小黑屋）、怪异编织玩偶与小土堆摆件，以及沙发上方雪屋“屋脊冲”挂画（与三角厕所叠加断基本跑不了）；室外发现一出门即有大变压器（对应孩子近视看花、业主干眼症、老人多年心脑血管疾病）及房子左前方“龙头位置”有公共厕所。随后作者在胡同继续陪客户看房，总结出帮人看房选房的两大原则：不强行介入他人因果，以及立足客户需求与条件做到“画龙点睛、顺水推舟”。"
+    },
+    {
+      "sha256": "6e8302e9a64142808c5371aad8610969624a5fd97fa0a1189240c2d13564dc61",
+      "filename": "你的窗外有窟窿吗？.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md"
+      ],
+      "summary": "结合商业办公窗外实景案例分析“窗外窟窿/陷阱”“臂刀”及“虎边逆水”等外局形煞对经营竞争与聚财的影响，并驳斥“风水是富人玩具”的观念，倡导普通人从日常保洁与选房避坑做起改善环境。"
+    },
+    {
+      "sha256": "be235f91605ce0b49cf2c37c656fccd46a6bacdf746de1b5224b7af19abfbfa2",
+      "filename": "你的脸上，藏着至高智慧！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "special-scenarios-and-selection.md",
+        "core-principles-and-glossary.md",
+        "business-dining-and-office.md",
+        "external-environment-and-site.md"
+      ],
+      "summary": "本视频从一座金色皇冠圆弧门洞建筑切入，指出圆形凸出属阳、具有“发散”与“流动”两大特点（有利出名但经商易散、一般行业欠稳，居住仅适于常旅游或连轴转之人），进而引出“建筑门脸”与“相面”在阴阳道理上完全相通。随后视频运用“高者为阳低为阴”“单数为阳主发散、双数为阴主吸收”“阴阳以下皆分阴阳”等核心心法，依次拆解人脸（鼻子、山根、鼻下、鼻孔、嘴巴与小舌头）、耳朵（耳轮与耳垂）与眼睛（眼白与黑瞳）的阴阳象意及性格/状态判断，明确反对整容刻意放大眼睛（增眼白），并在结尾以“相由心生——调整看不到的心（阴）来改变看得到的脸（阳）”点明改善面相的根本之道。"
+    },
+    {
+      "sha256": "e7b80ce98adafff19bed2431c5abf433b8cbcbc442b5c3edb3fc153635220e28",
+      "filename": "停棺中的床位，真不能住！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "special-scenarios-and-selection.md"
+      ],
+      "summary": "出差住狭窄酒店房间时，床放窗户正下方且与窗外马路平行导致睡后状态极差的风水忌讳分享"
+    },
+    {
+      "sha256": "d25786f970851cd0c924b870ea52f5c1d2206fbc43fb6f94b3a64046a5caac30",
+      "filename": "内外呼应，自会显现！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md"
+      ],
+      "summary": "通过实景案例讲解外置加装电梯（铁架子）与室内仓库铁架子形成“内外呼应”后引发健康症状的判断逻辑。"
+    },
+    {
+      "sha256": "ce0707f5985396e0905cc99d46da68d8c0ce4183d023ec9f107357c0c2d5e800",
+      "filename": "减速带，汽车减速！气运加速！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md"
+      ],
+      "summary": "通过园区商铺门前多向减速带、井盖收水、植物遮挡及开两侧门化解马路直冲并聚拢明堂人车流水的实景分析与古今融通观点"
+    },
+    {
+      "sha256": "cac31258c32fbf2d58f16aed2c7a252e7c258d13631117eea2a323fa7c6e812e",
+      "filename": "几个小柱子把店盘活了！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md"
+      ],
+      "summary": "实地对比天津同排三家酒店外局，讲解小石柱如何将“龙断、龙水拖出”盘活为“收龙水”，并按吃水次序与收水强弱评判生意量级及选住逻辑。"
+    },
+    {
+      "sha256": "2f50184ae2dbc255f16174c514c8ec43ee8f2285f2e5d99a429674b732373bd2",
+      "filename": "别拿爱好当专业.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "doors-and-interior-layout.md"
+      ],
+      "summary": "商业店铺与居家神像供奉（财神/二爷等）的常见错误摆法警示及香桌“第一权力位”的重要性"
+    },
+    {
+      "sha256": "b4224afdaa9c071cc3a3a48b7f90abd7a0cf53a7035b58b5a8858f857e516282",
+      "filename": "到极致了.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md",
+        "bedroom-items-and-decor.md"
+      ],
+      "summary": "视频实景拍摄前世界首富和珅的后花园“蝠池”。该水池形如蝙蝠，被作为聚宝盆；池子上方种植榆树，快到夏天时形状似钱币的榆钱会飘落进蝠池“聚宝盆”中，且池水“只进不出”，作者借此感叹其造景象意之极致。"
+    },
+    {
+      "sha256": "ad6b8f12d0339e0eaab70abe8fde09f8009c1ee60f4a2527ac80d4807d04971c",
+      "filename": "办公室工位的讲究.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md"
+      ],
+      "summary": "结合手绘示意图与实景案例，讲解办公室工位的形家四势（龙虎长短、龙虎过堂、玄武朱雀）、桌面立体布局及窗外与公司整体环境对事业和人际的影响。"
+    },
+    {
+      "sha256": "03281c7aba7caf0b0597e1f1464856bd6a0dabac07f95a02126141719826271f",
+      "filename": "办公选址看两年.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md"
+      ],
+      "summary": "帮北京望京一位美妆博主实地对比考察多套办公房源，结合凸角房、外名堂、官帽顶、龙过堂等格局与初创租金压力提出按一两年周期规划选址的建议。"
+    },
+    {
+      "sha256": "47506063a31cbeab5ca21610b19728d61dc5aa64811700c7023139188bca1cde",
+      "filename": "加个牌坊，改变竟如此大！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md",
+        "external-environment-and-site.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "作者先在行驶的火车上以远处似“海狮”的山峰阐释“太极点”与“步移景异”的观察心法；随后前往广东化州民主街，对比长沙坡子街实景与手绘A/B水流示意图，指出同样建牌坊，化州把牌坊建在右侧高处来水刚进主街的入口处，直接截断来水导致街区没吃到水而衰落，而长沙坡子街则是主街先吃满水流后在去水出口处用牌坊拦留水流；接着从形态（如限高拦截）、“坊”字本义（土方为边塞防护阻挡之墙）及历史属性（重名而不重利）揭示牌坊效用的本源，最后以地球、四季、昼夜、生命“子亥子”的“圆”型循环规律呼吁追本溯源。视频末尾对化州街道如何改造及街边“蜜雪冰城”位置好坏留了两道思考题未作解答。"
+    },
+    {
+      "sha256": "a7bbb2fdec1f653136e7102b00d45231ecd755dae70f45d35644e3e72f686128",
+      "filename": "北京顺义别墅，烦恼多多！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "doors-and-interior-layout.md"
+      ],
+      "summary": "实地勘察北京顺义一栋三层联排别墅的多处室内格局、陈设、挂画及长幼睡位问题，并结合客户调整约一月后的反馈讲解“人运”与“地运”（节气、六十甲子）的周期差异。"
+    },
+    {
+      "sha256": "78a2b5a21e2d9adbc1295aa1e2a4df51c61b534a8c51ffc91278742768352c48",
+      "filename": "厦门这个建筑，能看懂吗？.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md",
+        "business-dining-and-office.md",
+        "doors-and-interior-layout.md",
+        "special-scenarios-and-selection.md"
+      ],
+      "summary": "本视频以实景拍摄结合文化杂谈分为两部分：前半部分实景解析厦门一处船形红色建筑群园区的外局（入海口涨潮灌水、右侧跨海大桥拦水成“肚大口小”蓄水池、多艘小船聚集准备出海、左侧弧形建筑如“浪头”外推，指出适合跨境、外贸、物流、出海行业，并留题询问内地生意该对水口还是水库），随后实拍福建某酒店门前水池环状雕塑（优点“没有头、无限绵长”，缺点“打结”，并留题询问落水与涌水各自的优缺点）及酒店大门内凹“三角漏斗”形制（“宽进窄出”）；后半部分记录作者参观2026中国厦门国际佛事用品（春季）展览会见闻，赞叹福建对汉文化与民族文化根脉的传承，号召各行业及建筑设计师“先继承再设计”，让文化落地生根，并以“小船与航空母舰”比喻文脉支撑。"
+    },
+    {
+      "sha256": "58900fbd764df7605f2f69ebbd61241475d53d8582ece09fa3b45594281773fd",
+      "filename": "国庆出行选酒店指南.mp4",
+      "duplicate_aliases": [
+        "国庆出行选酒店指南 (1).mp4"
+      ],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "special-scenarios-and-selection.md"
+      ],
+      "summary": "国庆出行如何通过酒店内外环境格局、大堂前台、走廊装饰及窗外景观挑选好房间"
+    },
+    {
+      "sha256": "3245c2d8d1bd41647183e3a7619c35e2fde908e84e9a2df2451a3be5ca2a531e",
+      "filename": "在水口收水，天天爆满.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md"
+      ],
+      "summary": "实地堪舆一家酒店的外局水口格局与室内陈设，讲解门口正对停车场出水口及龙虎外局对客源和未来趋势的有利影响。"
+    },
+    {
+      "sha256": "dd804df9c8c68e610797cb900f33c37aed3ce2abaed50fd2971103ff99044986",
+      "filename": "外面比里面值钱多了！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md",
+        "external-environment-and-site.md",
+        "bedroom-items-and-decor.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "视频实景拆解了一家门前有高架桥的珠宝首饰店的外局规划案例：以黄杆绿叶“金镶玉竹”应对高架桥并呼应高价珠宝路线；在面向外看的右侧水口/客源位摆放“大钱包”装财；明堂花坛造景兼顾“见美”与“见水”；门口汉白玉大象按“右侧为客卷如意、左侧为主卷元宝”布置；针对门前做三层台阶易流失客源的问题，将最底层拉出做成“台（库）”以营造一层台阶的体感。结尾点明外局规划核心在于“适配”与“同声相应、同气相求”，同一套布局用于珠宝店合适，若用于饭店则易致做黑账、遭小偷。"
+    },
+    {
+      "sha256": "def1e9f4ce4f32b82efed4bb8573ef327926b4ce4ad34eb335991a3c54a9eda2",
+      "filename": "大象使用全指南！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "bedroom-items-and-decor.md"
+      ],
+      "summary": "结合自然界大象习性与大量实景案例，讲解商业及居家大象摆件的鼻部形态吉凶寓意、龙虎边摆放法则及常见错误摆法避坑"
+    },
+    {
+      "sha256": "cabbdefd93021d1c6e37ac2f3699137387ccf884de1a281086985cad17b60e35",
+      "filename": "天不语，象示吉凶！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "本视频为“北京风水师的一天（早上6:00）”实景短片，作者驾车前往昌平水库一带，随后在住宅室内窗前俯瞰小区大门及门前环境，引用《葬书》“夫千尺为势，百尺为形”并提出“有形必有灵”。视频通过画面贴图与手绘标注，将小区大门取象为“嘴”，将门前环形道路及中间土丘取象为喉咙下方的器官形态，指出业主家中已出现相关症状且庆幸到来及时；全片未交代具体楼栋朝向、未直接口播器官名，也未给出化解方案。"
+    },
+    {
+      "sha256": "2e337db10f9cc2ea012455b4ee629a5d24236191b737cd14d6cf83c2e6456e9b",
+      "filename": "天行健，你能行吗？不能，就顺势而为.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "special-scenarios-and-selection.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "作者通过北京大兴国际机场（位于城市中轴线正南“离”位、俯瞰呈“百鸟朝凤”凤凰形态）与北京首都国际机场T3航站楼（位于东北“艮”位、官方新闻曾称“龙”形初现），阐释“上个大运艮龙”与“离火运在正南”并非巧合，而是顺势而为、知行合一的体现；随后将“太极点”从所在城市切换到中国地图尺度，指出全国正南方的海南将于2025年12月18日正式封关并打造全球最大离岛免税市场，以此呼应“离”象，并在结尾留下三亚机场名称及47年前同日含义的思考题。"
+    },
+    {
+      "sha256": "c57a188073780cfff236dea46987d4b97f61124a17b824b55a38ac030f270a70",
+      "filename": "头为畸形，是好是坏？.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md",
+        "business-dining-and-office.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "视频由四个实景与感悟片段组成：1）以街边一栋顶部呈“头为畸形”、整体尖角拐角且形似准备起飞的飞机的大楼为例，指出其位于窗外会影响居住者头脑与精神休息，对应精神问题、偏激与想不开；2）实地解析福建山上某素食店（天竺禅林素食）外局，指出其外高内低、道路转折收口挤压水流与台阶来水在门口相交形成“借水则止”，加之店前带关栏三层高的“拜堂”、门面后退“舍得”换取发展空间、右侧长宽让客人归位及金色竹林的贵气能量，构成生意极佳的格局，同时称赞马路侧面的城市绿化拜堂使全区受益；3）下山途中观察正对上山路与斑马线的两只石雕小象及象鼻细节，强调“细微处见知著”；4）在高空航拍画面中解答学生关于风水调理“能量守恒”此消彼长的困惑，引用《阴符经》“三盗既宜，三才既安”，提出突破桎梏的两大心法——“提升太极点”与“做老天爷的小偷（把握盗机）”，并简述“有无”转化之理。"
+    },
+    {
+      "sha256": "c30f05062555292ca5fa402674dc3da0d455b1ba4736e8958a666cc1b59650f2",
+      "filename": "好房不便宜！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "special-scenarios-and-selection.md",
+        "doors-and-interior-layout.md",
+        "external-environment-and-site.md",
+        "bedroom-items-and-decor.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "视频记录了李清水为北京海淀一位购买竞拍房（法拍房）的业主进行实景风水勘察的过程。全片指出该房原业主因担保导致房屋被抵押，并逐一排查室内外隐患：入户即见鞋架与鞋柜上的裸露大玻璃及全屋多面镜子（主抑郁、精神障碍等）、船舱造型吊顶（主飘摇翻船）、阳台多盆长叶绿植（“三人成众”别养）、明堂缺龙头且下方绿地有坑陷致命伤（“踩下去就是小黑屋”）、楼后背靠弧形道路形成“腹背受敌/后面挨刀”，以及室内视角入户子母门左边过窄（主男的不行、女方多付出）。此外在主卧卫生间留下评论区思考题，并在结尾阐释“二手问题房须抹掉上一户信息改秉性”与“人找房子、业力不虚”的底层心法。"
+    },
+    {
+      "sha256": "1a922ff0092081d3e323937640e5aef7adad3deb39296505cdf8121706ea87dd",
+      "filename": "姻缘你得圆啊！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "doors-and-interior-layout.md"
+      ],
+      "summary": "通过两个实景住宅案例，讲解门窗与玄关造型出现“半圆”（圆缺一半）及“黄昏色”灯光对感情与婚姻（缺另一半、晚婚）的影响"
+    },
+    {
+      "sha256": "e95ae8296e645b36826cf68babf2d369480a01a645b483169eb70876dfd6c2c6",
+      "filename": "学会速断房屋，从夯到拉！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md",
+        "core-principles-and-glossary.md",
+        "business-dining-and-office.md",
+        "special-scenarios-and-selection.md"
+      ],
+      "summary": "视频从温州城市航拍引入“横平竖直对应务实执行力强”的观察，继而结合上门选房案例提出“君子居则贵左，用兵则贵右”及站在门口向外看“左龙右虎”的判定基准，并以“从夯到拉”五档避雷评级，系统讲解了住宅与商铺左侧（左龙侧）五种不宜出现的格局：拉完了（龙带路）、NPC（龙带路且过车）、人上人（龙泄水/拱手相让）、顶级（龙水拖出-有进有出/向下动扶梯）、夯（龙水拖出-有出无进/地下车库出口）。"
+    },
+    {
+      "sha256": "77beb7be07f481d98cc8de549dc0ea534c8fa731f9ca46dadbba1bfc3a76c20a",
+      "filename": "屋顶漏水！你能看懂吗？.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "core-principles-and-glossary.md",
+        "business-dining-and-office.md"
+      ],
+      "summary": "视频先以某大型商场中庭实景切入：展示网格状圆拱穹顶配合“撒网”跑马灯向下喷水（“抽水”）、下方带六边形蜂窝孔网与花灯的承水“大碗”，并吐槽其余工程不用心（光污染严重、“开天门”吊顶无美感）及地下重金打造的海洋动物区，称赞开局的“大碗”做得还算不错；随后用主要篇幅由蜂窝切入底层形状象意科普，指出“六边形是效率与秩序的终极算法（只体现在无机物上）”，而“五边形（含五角星黄金分割）是灵动与生命的象征（有机物与生命代码）”，并在结尾预告下期讲三、四、七八九边形，同时留下关于“圆是一边形还是无限边形”的作业。"
+    },
+    {
+      "sha256": "75869117e7dcc90cb60ea1671acb30e5fae6a672d1ba965cfdceedae8e9abfb0",
+      "filename": "帮有钱人，不算本事，帮别人有钱，才有实力.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md",
+        "business-dining-and-office.md",
+        "doors-and-interior-layout.md"
+      ],
+      "summary": "视频记录李清水在贵阳的三处实景考察：首先指出贵阳地标双子塔分别仿照罗马君士坦丁拱门与美国（“漂亮国”）白宫的大门特征，强调门的数量、尺寸、门槛与材质象意跟使用方息息相关；随后勘测一位金融业业主新租的未装修办公室，指出玄关需改造、当前会议室桌椅会导致员工无产出无结果、会客间布局会让老板屈居下位易被乙方和员工拿捏、柜子需更换，但肯定其窗外“地上地下两条线”从右上往左下走的动线外景非常适合金融业发展；最后在夜间解析“贵阳之前首富的家”外局，展示其门前凹字形建筑收纳对面凸形水景名堂、以当地最高建筑作为左方、以及对面楼群呈层层高后归于维稳的外局格局。"
+    },
+    {
+      "sha256": "2012917aa038326579b8d72a5f38aa3871c11fbacb33d9d08c71710b5d9246a6",
+      "filename": "开店要学！回字门有回头客！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md",
+        "doors-and-interior-layout.md",
+        "external-environment-and-site.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "李清水结合苏州饭店（上上谦墙面）、北京四季民福烤鸭店、停车场咖啡店、天虹/奥林匹克购物中心及路冲大厦等实景案例，讲解商业门店“回字形/内凹门洞”的两大核心作用（“收水/收逆水”与“漏斗式缓解路冲”）、外局避坑条件（门前无水且明堂架立交桥不可盲目做内凹）、龙边（左边）配鼓与铃铛“做名声”的搭配方法，以及“像山洞般给人安全感、形态包容开放”的底层心法。"
+    },
+    {
+      "sha256": "5fd43ed794b6516ee8691b40e5bfb39423033349a87aac3f12bd08a5120f758c",
+      "filename": "当官选什么房子好？.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md"
+      ],
+      "summary": "以实景中式大宅门前外局为例，讲解走仕途（当官）适合选择的房屋外局与门前形制特征。"
+    },
+    {
+      "sha256": "dccdab1e5d7919b86af843a3256054f82091aab672b1ecd6680bd3bb2cd244ea",
+      "filename": "想不赚钱都难！这位置.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md",
+        "core-principles-and-glossary.md",
+        "external-environment-and-site.md"
+      ],
+      "summary": "李清水在新疆（标题“北京选房师的一天 新疆 11:30”）实地勘察一排临街商铺的选址案例。视频对比了同一排铺位中最好、普通与最差的三种外局：最优选的店铺虽然面积偏小，但站在门口向外看具备“前有农贸市场单出入口下坡天然收水+开阔停车场聚气”“右侧地铁口与道路形成玉带环腰来水”“紧邻十字路口让人车走走停停”“左侧墙体延展很长”等优势，只要不做快消、踏实经营几乎不会赔钱；而右侧紧邻商铺因正前方被地铁施工围挡堵住导致“没有明堂、发展不出去”，再往右多数铺位“食之无味，弃之可惜”，最右侧一间更因“左高右低且向最右边拖出去”而被定性为“不弃之才可惜”。文末结合当下人口红利消退的背景，劝诫创业与选址切勿草草开始。"
+    },
+    {
+      "sha256": "5720425462d167507faccac1857e3c304b1759290ce9d4153aea7865284578f4",
+      "filename": "房子若只用来住，那太亏了！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "core-principles-and-glossary.md",
+        "external-environment-and-site.md",
+        "bedroom-items-and-decor.md"
+      ],
+      "summary": "视频以一处实景住宅为例，先从厨房窗户向后侧俯瞰，指出屋后一条弯曲延伸的小路形似人体弯曲的脊柱，对应业主母亲腰椎下段脊椎侧弯、压迫神经且下床困难的情况，并强调判断时不能一概而论，需结合楼层与内部装修；随后展示女主人卧室床旁摆放的老式脚踏缝纫机，结合缝纫机与手持针的贴图指出这与她每天扎针灸的境遇相互呼应、并非偶然；最后引出《黄帝宅经》“人因宅而立，宅因人而存，人宅相扶，感通天地，故不可独信命也”，阐明“人宅交感”的底层心法——人与住宅相互依存，人、宅自身的形质会与对方的境遇相呼应，不应让自己的房子“受委屈”。"
+    },
+    {
+      "sha256": "0d64b1579cbf23e245a20e4cda418e16b7dff095172bf93204bd3bda80609326",
+      "filename": "手上有这个纹路，天选之子！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "special-scenarios-and-selection.md"
+      ],
+      "summary": "结合中国三大龙脉、传统风水四象与全息理论，解析手掌掌根大小鱼际、贯穿“天地人”纹路及大拇指长短的性格、事业财运寓意，并给出明堂戴戒指调理方法。"
+    },
+    {
+      "sha256": "f71cf87fb9537bb2c27eee76fda0d64d3dfeef12f15137288b6d018c0b10ab73",
+      "filename": "招财摆件？弄巧成拙！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "bedroom-items-and-decor.md",
+        "doors-and-interior-layout.md",
+        "business-dining-and-office.md",
+        "core-principles-and-glossary.md",
+        "special-scenarios-and-selection.md"
+      ],
+      "summary": "本视频由李清水（北京福居）主讲，通过多个实景摆件案例剖析“招财/镇宅摆件弄巧成拙”的常见误区：首先以门口放置无头跪射俑引出“低调免损”的典故并反讽其让人“摸不到头脑”；接着指出部分店铺将原本放在房檐或桥下用于避水灾的“蚣蝮（避水兽）”搬到门口并强行改名为“吞水兽”，反而把“避水”变成“招水”，且水被吞后人也捞不着；随后借门口朱砂点睛麒麟（强调“牛蹄子”辨麒麟、“大猫爪”辨狮子）及其“龙侧前段”地面荒草破败、旁置无头俑的实景，引用《葬书》“气者，形之微；形者，气之著”与“气凶则形必粗顽”；最后对比了服务业门口常见“报信看大门的”步兵俑与“做过了头”的宾馆客房摆兵马俑案例，严厉指出随葬品进卧室/客房会导致“阴盛则阳虚”（避审字幕作“太阳强月亮弱”），劝告“不想吃药（避审字幕作‘糖豆’）别去体验”。片尾顺带以“黑色属水、水能生木、木主生发”介绍了一款黑檀无事牌。"
+    },
+    {
+      "sha256": "f17cfad9a0e8f02f4d69864070b90931fd7625d14f699aa15528c6d05fff70ec",
+      "filename": "揭秘！千年道观的山水奥妙.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md"
+      ],
+      "summary": "记录夜宿福建石竹山道院祈梦洞及清晨登顶状元峰的经历，并结合道观门形与周边水库、山势、自建房实景讲解“云门”、下手砂收水及“人物一体”等环境格局特征。"
+    },
+    {
+      "sha256": "e63ad8ba6a6b25c0e961d187d6ccc656216e34b9e9c56f31a28b6165deabce91",
+      "filename": "搞清楚姓，你就是天选之子！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "special-scenarios-and-selection.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "本视频围绕“如何起一个对自己好的别名”展开，提出“音、象、用，以用为归”三步体系：1）音：区分大姓贵端正（张赵刘王）、小姓见意境（沈江苏白），依据“同声相应、同气相求”避免凶恶谐音（如刘雪、王国、杨伟），并提出同姓同根同源，读同姓先贤著作事半功倍；2）象：追溯汉字本源（如“莹/营/荧/萤/劳”上方实为双火主夜间作业、“辰”为手持石器劳作），并用立太极点“男左女右”判别婚恋字象（避开“翔、珊、鹏、彬”及“ABB”叠字结构以求好姻缘）；3）用（最重）：先认清八字“出厂设置”，顺应并放大优点而非盲目缺啥补啥五行；再结合当前行业与时态灵活调整（如读书叫李清水、做经济改李富生）；最后在快递外卖名、微信名、花名与别称中高频用起来，作为个人在能量波世界中的坐标。结尾客观指出人生满分100分中“一命二运三环境、四积阴德五读书”占至少70分，名字仅占5-10分，属于车标和导航而非发动机。"
+    },
+    {
+      "sha256": "da5bc470441f62440fc0344c6acb83df0ecd302ac2900b5b8c09f3e4cdda1704",
+      "filename": "斜门歪道，没有更形象的了！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "core-principles-and-glossary.md",
+        "external-environment-and-site.md",
+        "special-scenarios-and-selection.md",
+        "doors-and-interior-layout.md"
+      ],
+      "summary": "视频开篇借乡间“斜门歪道”（院门为迁就朝向而斜开、左侧又有大歪路）与成都“高挑无靠的玻璃房”两处实景指出先形后向与避坑原则；随后以成都（四川盆地“凹者为阴”、常年雾霾少太阳致阴盛阳衰）与东北（“过阳”导致女性性格直爽刚猛、俗称“虎”、沈阳设全国唯一男性家暴庇护中心）作宏观环境阴阳对比；接着提出衣物、房屋、汽车、周边山川道路机理的多尺度“阳宅”观；最后阐明学风水的核心心法——“以自然为老师”（引《阴符经》《道德经》），并以地球生命20种常见氨基酸几乎全为“左旋”解释自建房为何要“左边有靠”“建龙过堂”，收尾引用《皇极经世》“以物观物，性也；以我观物，情也”。"
+    },
+    {
+      "sha256": "1934fcaefc8bffb8aa4d1b6fe012c94a239e77d97edc1eb9076c0a4abf499c74",
+      "filename": "明堂变暗堂，怎么发展！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md"
+      ],
+      "summary": "实地勘察前欧派家具园区门面房的外明堂、门口台阶、室内枯枝鹿画及“龙侧暗堂”格局与改造评估"
+    },
+    {
+      "sha256": "1d2439dca64ec250eec5069efd0590c643a866fa4c1be018f083232b9340568a",
+      "filename": "楼的心脏没了，是好事吗？.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md",
+        "core-principles-and-glossary.md",
+        "business-dining-and-office.md",
+        "doors-and-interior-layout.md"
+      ],
+      "summary": "视频围绕中间掏空的现代建筑（“门”字形楼、圆孔楼等）展开，以太阳系行星绕太阳运转形成的“向心力”类比公司或建筑的核心，指出建筑中间掏空如同“把太阳干掉”，不利于集中管理与团结一心，并给出将中空部分“填上”的对比改造示意。随后引用宋代《营造法式》“斲轮之手，巧或失真”，提出“有术无艺”生硬呆板、“有艺无术”失去章法、“艺与术双修，方为上乘”。最后以天津多家饭店装修漂亮但门口设大下坡（“有艺无术”、问观众是把客往里收还是往外送）作反例，并以桥下唱歌利用天然扩音器作“艺与术结合”的正面例证。"
+    },
+    {
+      "sha256": "b496f7bf66c257d813fdc04b7086589f731cbecbb021e08590b1eb907fee83cb",
+      "filename": "楼盘绿化见水平.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md"
+      ],
+      "summary": "通过实景小区楼盘讲解“拜堂收水”式阶梯园林绿化如何实现门洞藏风纳气、旺财运及保护一楼隐私。"
+    },
+    {
+      "sha256": "5acf4559a099d51a1d452e525d5642994f3b40f26a7afe4e544be951c3cbe86f",
+      "filename": "此事古难全！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md",
+        "doors-and-interior-layout.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "本视频记录了作者在北京朝阳替客户实地勘察一套住宅的过程：外局方面，先以“国际友好手势”（配竖中指贴图）调侃附近高层塔尖造型，再通过房子后侧外局断男方母亲有实力，并通过前侧外局“明堂见水层层高”（配金元宝贴图）断能赚钱但开销大（财不外露）且男方桃花运旺；室内方面，依据柜体形态位置断业主财富水平高、水与灶位置断女性掌握话语权、厨房阳台实景断家里女人近一年动过手术、下沉式客厅断心脏血管常年吃药，并提醒家里尤其公共区域不要腌菜。片尾作者在车内点明核心服务理念：技术只是基础，更要站在客户境遇设身处地为对方着想。"
+    },
+    {
+      "sha256": "8940dfcfedb2129a39e5958a462049b3b8807e9bb01af9cf99bc91a76ac7840a",
+      "filename": "沉浸体验.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "special-scenarios-and-selection.md",
+        "external-environment-and-site.md"
+      ],
+      "summary": "以Vlog形式沉浸式记录风水师赴山东出差看房的一天，并穿插反季节饮食、清明烧纸时机及办公楼反光煞、明堂施工等判断要点。"
+    },
+    {
+      "sha256": "0f6e68b9f8814c27e275aa71068481a17294f4ed83c0d587c524dfc363650b17",
+      "filename": "渣男渣女，遭不住！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md",
+        "doors-and-interior-layout.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "李清水受重庆新房业主之邀指导装修方向，先从阳台与客厅俯瞰外局：肯定窗外连绵平缓的环抱山脉远气长，主“长和稳”，极适合从公之人；指出客厅超大落地窗必须修正（窗就是窗，不是墙）；用红线与箭头分析小区长方形明堂两侧窄、向中间聚气的格局（聚而不散利专技凝神，阔而不乱利管理展略）。随后检查两间次卧窗外直对邻宅天井的“陷阱/小圈套”，指出无树遮挡的次卧装修不可马虎。最后用“谈恋爱”作比喻总结装修调理核心心法：外局不良形煞如同渣男渣女骚扰，若室内杂乱便会内外呼应，装修正是通过家具、色彩与材料给房子“改脾气、改秉性”，断绝不良联系并吸引优质气场。"
+    },
+    {
+      "sha256": "6d99aaf7c599ff0258ff9bd8d97cdd48064bbab0d0915ec4960d56623592f0f4",
+      "filename": "玄学养鱼指南.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "bedroom-items-and-decor.md"
+      ],
+      "summary": "讲解家里是否适合放鱼缸、鱼缸摆放的四象方位吉凶、禁忌摆件葫芦、外局有水时的引水原则、无鱼缸时的“人工拜堂水”做法及商业酒店水景正反案例。"
+    },
+    {
+      "sha256": "bbd3eea9065ead7733c543c8b77f02242253802b7bd580b9d4d0be3829358802",
+      "filename": "玄学选房间旺自己.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "special-scenarios-and-selection.md"
+      ],
+      "summary": "讲解出门旅行与出差住宾馆时，如何从房间位置、户型结构、采光阴阳、门口形煞及门牌号结尾来挑选旺自己的房间"
+    },
+    {
+      "sha256": "8c12eae1c6b0ba872cdbd98972de56d788d9d05fdde74412b11479388b55ecd4",
+      "filename": "生意好的店，都有共通！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md"
+      ],
+      "summary": "通过实地探访长沙一家生意火爆的骑楼面粉馆，讲解旺铺外局四势、下手砂、龙头龙退、路冲及室内挂画与财库特征，并附带对堪舆从业的感想。"
+    },
+    {
+      "sha256": "0e1e6d7cd9e81fd80fda02b397552fb16d06dc476d246d6014f2d79b6281761b",
+      "filename": "用玄学教你避开火情！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "special-scenarios-and-selection.md",
+        "external-environment-and-site.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "本视频从起火三要素（可燃物、火源、风）切入，在形家风水框架下系统梳理了7类容易引动火情的“火源”外局/物象特征（剪刀煞小于90度分叉路摩擦生热、龙头位或近窗变压器电缆线、周边大面积红色或尖角三角形建筑、闪烁红橙色霓虹灯与炮竹内外呼应、成片红色旗帜风火、周边尤其三根烟囱的外实中空效应、别名“火木”的龙柏树），随后结合“气乘风则散”与“风者百病之长也”剖析三面来风（望京SOHO）与八面来风风车楼体（宏福苑平面图）的助火风险，并在结尾针对“离火大运”火灾频发给出三条明确避险建议：近外局处不放可燃物（如空调外机旁不放木头、竹子、纸板）、规避前述七条火源、住矮点。"
+    },
+    {
+      "sha256": "29c7e297439b9c01ca30737e020189a4c1639dd2cc51464fefc475572df507d2",
+      "filename": "用玄学让你睡好觉.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "bedroom-items-and-decor.md"
+      ],
+      "summary": "通过卧室化妆镜照床导致失眠与精神差的案例，建议改用可遮盖镜面的梳妆台以改善睡眠。"
+    },
+    {
+      "sha256": "273534a38c646ab0180cf6e1592f0b73e5ad5321cf4ddc08bb2f8b7000fd8c33",
+      "filename": "用玄学选好吃的餐馆.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md"
+      ],
+      "summary": "通过站在餐馆门口向外看“左青龙右白虎”方位，依据厨房与收银台所在左右位置（及门口位置、红地毯等）来快速判断餐馆是否好吃、贵贱及性价比高低。"
+    },
+    {
+      "sha256": "b6e490dca062b9c4517f2fccd1e14ed9e2f7caf10c9c9faf4e126ac4a390082a",
+      "filename": "自然之力！其大无外，其小无内.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md",
+        "core-principles-and-glossary.md",
+        "external-environment-and-site.md"
+      ],
+      "summary": "作者实地探访西安一家极为火爆的肉夹馍店，指出虽然其肉夹馍味道中规中矩，但外部选址与店内布局为其带来巨大加持：店门外右前方有学校出入口作为天然水口（水的本质是车流、人流、现金流），近处路口红绿灯构成天然“下手砂”并促成“水聚明堂”带来免费客流曝光，客位方向虽有电线杆变压器（居家为差，但商业主能耗与消费，同时伴随评价两极分化隐患）；店内设有独立隔出的内明堂、墙面“金底招牌一大溜”的投资位、虎侧收银台与现烙明档厨房，以及易促成加单和打包外带的木质方桌方凳。最后总结商业地带选址总纲“以形势为体，流动为脉，装造为皮肉，草木为毛发，门户为名声”及“分金差一线，富贵两重天”。"
+    },
+    {
+      "sha256": "7726695ddbfacf42555a2e1da7180f58c04c1fe01a9acc1f8e86a2c99b729fee",
+      "filename": "装修能改也不买！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "special-scenarios-and-selection.md",
+        "external-environment-and-site.md",
+        "doors-and-interior-layout.md",
+        "bedroom-items-and-decor.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "李清水在河北为业主实地选房（带装修二手房）的实景分析与避坑心法。视频先点评路边三栋红黄蓝三原色孤立住宅缺乏周边环境支持（孤阴不长，独阳不生）；随后实勘目标住宅：入户门直见水龙头且厕所正对门口（挂帘子鸡肋无用）、客厅窗外左青龙侧偏弱带路且楼层为4楼402（利闺女）、阳台设厨房（女性主理内外事务）、屋后可收水但树多、次卧空间小衣柜大及窗外不利妊娠、主卧无阳台缓冲且左边空空如也（哪怕装修能改也绝不建议买）、四层斗柜层数不对有瑕疵。最后以“木桶效应”和“莫贪低价二手房”总结：买房取决于最短的那块木板，莫为眼前利，亏了长远福。"
+    },
+    {
+      "sha256": "0dc9a3402d49a7d8ffa3f11ab2acfbfc2ac9e84e224474691facd03943ce8e4b",
+      "filename": "超市还能这么逛？.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "core-principles-and-glossary.md",
+        "business-dining-and-office.md",
+        "external-environment-and-site.md"
+      ],
+      "summary": "视频开篇先以夜间行车实拍指出高楼头顶亮灯不利夜间精神休息且形似“孔明灯”易燃（未给化解方案），随后在冬至逛超市时指出B1层“7FRESH 七鲜超市”前方明堂直接被扶梯压住、下电梯找不到门且前店已倒闭（未给化解方案）。接着视频以超市常见蔬菜瓜果为主体，系统阐释形家“观形取象”的底层心法：1）中空似管利通肺（7孔脆藕、芦根，引荀子《天论》“形聚而神生”）；2）多子善养润滑身体（石榴、猕猴桃、西红柿、葡萄、火龙果）；3）根茎块状固本益脾胃（红薯、山药、土豆）；4）层次分明善调和与“阴阳一体”（橘子陈皮、橘丝、果肉不可偏废）；5）以形补形（核桃补脑、大葱加黑木耳治耳聋耳鸣、红根韭菜依《黄帝内经》“诸内者，必形诸外”外红内充血）。最后借冬至南北方皆宜的元宝饺子，强调“道法自然”——人工捏制的元宝不能招财，真正有力的是稀少的天然“自然的元宝”地形，并以冬至后太阳直射点北移、“夜渐短，光渐长”作结。"
+    },
+    {
+      "sha256": "cd437e8c4f491980e384bb064a6a385547a5011ce6810e40163e1b89d351a87d",
+      "filename": "路，原来是这样的！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md",
+        "business-dining-and-office.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "本视频从十字路口三栋形似“追尾”的倾斜大楼切入，指出马路周边环境与人的安全、平安财富及生意紧密相连。随后，作者将知识分为“术”与“道”两个层面：在“术”的层面，系统拆解了六种马路标配设施（L形悬臂杆、指示牌、网格、路箭、龙门架、牌楼）以及植物揽客的形意与商业影响；在“道”的层面，通过甲骨文与金文字形剖析了日常“道、路、街”三字的底层能量差异，并给出分别用于教育孩子树立人格（看附近的道）、开店经商求财（看最近的路及路名契合度）、灰心失意恢复斗志（逛最近的街）的实用指引。"
+    },
+    {
+      "sha256": "45676b9db95898ca89d6a7a7eab794e4ac4d57497985da572ac6359111a0ce19",
+      "filename": "这个建筑你能看懂吗？山东济南.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md",
+        "business-dining-and-office.md",
+        "core-principles-and-glossary.md",
+        "special-scenarios-and-selection.md",
+        "bedroom-items-and-decor.md"
+      ],
+      "summary": "李清水在山东济南实景拍摄的四段风水观察与心法讲解：1）对比星级酒店室内外水景，室内水景安静内敛做收、浅水慢流清澈（如躺下的金条），体现商人求长久有限利润；门外三个喷水碗水声大且同时向内外流，喻示“财聚人散，财散人聚”，分财聚人心；2）航拍济南规整方正的楼群路网，指出环境形态塑造人重安稳、讲规矩的精神气度；3）分析十字路口一栋左右高耸伸出、中间弧形内凹的大楼（中信银行），说明其展开双臂迎向红绿灯车流人流蓄积处、绿灯直接入怀的格局，并提示结合楼体与玻璃纹理思考“海里捕鱼虾的器具”；4）从酒店房间窗外俯瞰外景，点明“外定成败，内定吉凶（字幕写作‘鸡胸’）”，强调外局不可改且同户型每层外景不同、失之毫厘谬以千里。"
+    },
+    {
+      "sha256": "ddc1e75a7312fb9d2a078a2429187de7d8e522d89ec37faa1f0ed51faee85787",
+      "filename": "这么多好东西，可惜无人发展！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md",
+        "core-principles-and-glossary.md",
+        "doors-and-interior-layout.md"
+      ],
+      "summary": "本视频以海南文昌实景商铺案例切入，系统讲解了靠右行驶交通规则下的坡道选址A/B/C/D四位模型（A位吃积水需配明堂开阔、C位下坡加速难留客、B位势能最强分“收好逆水”与“横过水”两极、D位先难后易常出三年以上的老店），并指出C位等差铺位的核心改善逻辑是门前流量“降速”（实景演示地面设减速带）。随后引出《孙子兵法》“善战者，求于势，不责于人”的借势心法，阐述可借天时、山水、地名路名及汉字“通”（高墙夹道畅通之甬道）“顺”（川流不息、思虑无淤结）之势；后半段为作者参观文昌孔庙（解读《说文解字》“儒”字、点评棂星门无门扇且两侧堵死的不讲究做法、指出孔子佩剑像与前方两棵如“毛笔”的椰子树、代大家敲状元钟与击鼓祈福）及海滩搭沙四合院的感怀。"
+    },
+    {
+      "sha256": "84a1c8c35d443178dae7dad4057ffe51b4aa7771815beabe8e5dfded043f1f89",
+      "filename": "这么大的地方，浪费了！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md"
+      ],
+      "summary": "对大连北站附近某星级酒店外局、内明堂大堂及高楼层客房窗外格局的实地风水勘察与点评"
+    },
+    {
+      "sha256": "3ebcfa37f8cd0de46bbdf6d3732cb5a9b13cf0f1516a0305bc4a459b7e5b3182",
+      "filename": "这么搞，想赚钱不容易了！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md"
+      ],
+      "summary": "作者借赴浙江永康出差途中的酒店内外实景与街头见闻，剖析导致商业场所留不住回头客、负债走下坡路及经营压力大的格局象意与避坑要点。"
+    },
+    {
+      "sha256": "039e6e65129d0e1e63b9f7dbacbacc69ad42bcab4682bb3e8073eb3cfcfffde4",
+      "filename": "这么装修哪能行！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "doors-and-interior-layout.md"
+      ],
+      "summary": "结合餐厅双层餐桌与三鹤油画实景，讲述家居装修及“天不语，象示吉凶”的物象对婚姻关系的影响"
+    },
+    {
+      "sha256": "7400631b7b798a6280ce50c2aa8f1657fdabf37dc1e27c67c625e9997d7802c6",
+      "filename": "这办公室太适合他了！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md"
+      ],
+      "summary": "通过北京某年创收5000万律师主理人办公室外局与多个实景案例，破除对“路冲”“反弓”的片面认知，并剖析北方“用鼎收水”的布局正误及鼎的文化与自然哲学内涵。"
+    },
+    {
+      "sha256": "914b2b59f54e1801ef6bf3a2a2ce320708619a9a2981ec00b28bcc3d1f46b590",
+      "filename": "这奶茶店，气运加持太强！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md",
+        "external-environment-and-site.md",
+        "core-principles-and-glossary.md",
+        "doors-and-interior-layout.md"
+      ],
+      "summary": "本视频分为两大部分实战与年俗讲解：前半部分实地考察杭州鼓楼旁的沪上阿姨奶茶店，拆解其“龙过堂吃虎水”、钱袋子兜水、停车场“停”聚、鼓楼“水随山转”及路窄缓流聚气、拜堂水、绿植云雾护气、右前方水口及斑马线停顿视线、“栓马桩”留人流等上佳商铺外局特征，并在杭州街区窄水渠旁示范了避开前方大坝、调整视角“收水”的方法；中间穿插杭州街景游览与太平歌词演唱；后半部分针对过年写“福”字，讲解左偏旁护佑象意与右半部“一口田”按动脑、跑业务、存钱、拓市场、置家业等需求调整笔法的技巧，并重点警示“田”里四不沾（红十字）、斜叉变形等写法禁忌，建议自己横平竖直、稳稳当当手写“福”字。"
+    },
+    {
+      "sha256": "985f5e805165566fe03a24f1790aa74041043b7f7d201bd8c2ae0ef751f9a00a",
+      "filename": "这店你能看懂吗？.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md",
+        "core-principles-and-glossary.md",
+        "external-environment-and-site.md",
+        "doors-and-interior-layout.md",
+        "special-scenarios-and-selection.md",
+        "bedroom-items-and-decor.md"
+      ],
+      "summary": "本视频上半部分（00:00-01:31）以新疆伊宁一家名为“十八摄影馆”的旅拍店为实景案例，剖析其门前减速带、窄路易堆积车流、地面路标分流、马路对面停车场“远方客源”、店侧水渠“只进不出”、侧门正对斑马线引流但入口狭小遮蔽（对比对面被树牌堵死的路口）、店右侧“界水”以及店内斜角曲线结构对艺术美学行业的适配性；下半部分（01:32-03:07）借新疆“三山夹两盆”如“疆”字右部的“阳包阴”及中间天山“阴中之阳”地形，解读当地人直爽包容且有原则的性格与高眉骨深眼窝的立体五官，并由新疆初雪引出家居环境应“契合自然，虽有人作，宛若天开”而非盲目摆放水晶、貔貅的底层心法。"
+    },
+    {
+      "sha256": "a71f6304c394c39d37e78c5d4def72cd3c1eb9fc1e89745dad79aff758b4562f",
+      "filename": "这建筑应放成都啊！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md"
+      ],
+      "summary": "视频开篇车拍一栋中间方形镂空、形似数字“0”的高楼并提问像哪个数字，随后切至高处窗户向外俯瞰住宅外景：下方虽有一条小路对着窗户，但瑕不掩瑜；左侧楼房蜿蜒绵延如游龙，穿过正前方由其他建筑接上向右继续绵延且高度适中，属难得的漂亮外景，主踏踏实实、平步青云。唯一瑕疵是右侧有一栋“外实中空”、形似数字“0”的建筑，提示大人小孩平时关爱眼睛、上了年纪早早养生并管理好心率，且投机取巧虽可一时得利但难逃归零。"
+    },
+    {
+      "sha256": "35ad69ea64bf888fc73a999f1c95a5506b3640f2330a1a08745e36adc4812583",
+      "filename": "这房碰到，不跑等啥！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md"
+      ],
+      "summary": "实地看房分析窗外外局与室内乱摆石头狗笼等问题，并总结买房租房观察原住户的三大避坑原则"
+    },
+    {
+      "sha256": "5580653dc03a74ab36d197d5c09d7b6f06111dd789c7dfc9d4f8c3b02e096485",
+      "filename": "这楼，你看得懂吗？.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md",
+        "core-principles-and-glossary.md",
+        "business-dining-and-office.md",
+        "special-scenarios-and-selection.md"
+      ],
+      "summary": "本视频以实景游走与文化思考相结合，先剖析三处建筑外局与商业水局案例：两栋窄间距楼中间的齿状连廊（“两排牙齿摩擦”主邻里不睦与风速快致中风，对应“火雷噬嗑”，仅适合律师行业）、“天际万国酒店”乌纱帽形屋顶（“有形必有灵”）及高位招牌望河水、“水裹”汤泉招牌挂近三层楼高以借京杭大运河与两道水闸拦水聚财（并留出门口缺点的观察题）；随后借贵州行阐述“地势起伏越大、阴阳之气变化越大、贫富差异越大”的宏观规律，并在民族博物馆探讨中华文化重“发现”而非“发明”的传承特质，用“月”字水书与自绘蜡染说明先天八卦乃古人记录月相盈亏（满月为乾、朔月为坤，月的八卦属阴）；最后抛出商场水系上下游/左右侧店铺兴衰考题，指出外沿垫高水池反映开发商“抠门”，并在瀑布彩虹前阐释“天时（时间可等）、地利（空间可调）、人和（老子‘无为’、佛家‘利他’）”的核心心法。"
+    },
+    {
+      "sha256": "a52f8b01102998372bcfbb4335dc2c899da70e915bbc0688618d32287758a18d",
+      "filename": "这种位置还看什么！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md"
+      ],
+      "summary": "通过实景案例解析桥下及门前有高架路、过街天桥的门店与楼房为何难聚气、易出现“虚假繁荣”且多转让出售"
+    },
+    {
+      "sha256": "f4fc402bd979e0fb1d07c65cf0b4340454186d684d00ae73817c3abe2fe27215",
+      "filename": "这种房子压力太大！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md"
+      ],
+      "summary": "实地勘察北京一处四五十平一楼商铺，分析其“扁担房/天陷屋”、门口高台阶、小反弓及室内抬高厕所与“龙后段缺角”格局并给出不予考虑的选址结论。"
+    },
+    {
+      "sha256": "b871c749cf1c25244be318123e146d88409dbdd58e0aa7bfdd3044ccdb9f0841",
+      "filename": "这种植物最好别养！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "bedroom-items-and-decor.md"
+      ],
+      "summary": "科普一般场所不宜养爬藤类植物（含绕柱攀爬植物）的象意原因及花店等行业例外情况。"
+    },
+    {
+      "sha256": "b860e2be7857731332ff1727fe3993f38ebd3a323ef1526547efa3132722e7b3",
+      "filename": "这酒店样子，你能看懂吗？.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md",
+        "external-environment-and-site.md",
+        "doors-and-interior-layout.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "视频围绕各类酒店的外局建筑形态、门面装饰、内部布局及商业底层逻辑展开实景讲解：首先分析外侧内凹、中部凸起的“元宝形”弧形酒店聚财象意及其前方中间台子太高遮挡外水的缺陷；随后列举门口形似“剪刀”的避坑案例、外局如“酒坛子破了”导致盛不住水且夜里经营困难的案例（结合“酉”字构字拆解酒篓、酒缸与酒液），以及竖向密集垂落如“披头散发、重压”的跑马灯反面教材与横向跑马灯对比、门口瑞兽被围栏圈起且腹部遭重的问题、客房内厕所对床做隐藏门仍非最佳方案的细节；最后总结酒店行业本质在于人或酒水的滞留与存储，做生意本质是自身与外界交互，需明晰自身行业所需的形态。"
+    },
+    {
+      "sha256": "4f38badbbcad44b455320845104b5c53660e65a53a609f479afe9337bf3224b4",
+      "filename": "这酒店还能这么开？.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md",
+        "external-environment-and-site.md",
+        "doors-and-interior-layout.md",
+        "bedroom-items-and-decor.md",
+        "special-scenarios-and-selection.md"
+      ],
+      "summary": "本视频前半段实地剖析一家海边度假酒店的风水造景手法（招牌处白色遮挡）：包括入口象鼻状木雕与前台大象朝向大海/入口、楼层大象木雕、环形中空“一透到底”的透天厝结构、针对“内高外低泄水”地形设计的阶梯状蓄水池、水台上象征“坐主朝客”且“任人zg”的石雕小猪（夜间配艳丽彩灯）、白虎位（老虎头位置）立旗杆防闹事，以及双船接待大厅与围合中鼓主楼构成的“金元宝”象意，赞扬布局老师有水平且正派向善。后半段结合立春进入丙午马年，指出喜火土者得利而喜金水者需降火，推荐去河南洛阳（取“阳落阴生”之意）及顺游龙门讨好兆头，并寄语马年做事重在“动与静的平衡”。"
+    },
+    {
+      "sha256": "021ebaa9b1b6b602129bea90499db0e4e3ad36969fda774f0260de8c10dc0405",
+      "filename": "这门口，你能看懂吗？.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md",
+        "core-principles-and-glossary.md",
+        "external-environment-and-site.md",
+        "doors-and-interior-layout.md",
+        "bedroom-items-and-decor.md",
+        "special-scenarios-and-selection.md"
+      ],
+      "summary": "作者在香港实地勘察多个商业街区、酒店与中环建筑：首先提醒机场与酒店大堂的大型水景用法在商业与居家均不可盲目模仿；随后以同一条街冷热悬殊的商铺切入，提出当门面与地势大致相同时核心在于对比各家的“堂”（更大、更深、更高），并手绘“远/中/近”三段图，依次拆解远端变深（对门地下车库，但需结合坡度与左旋/右旋综合判断）、中段提升（门前无停车与旗杆，比周围店铺强即胜出）和近端提升（自家门面内缩退堂变深）；接着排查一处香港酒店套房的内外局隐患（细长走廊四道门、空心陶瓷带五官台灯、窗外笔直细路冲来带拐弯、大转角玻璃书房、卧室龙强虎抱且远侧关栏），给出拉窗帘、客厅长亮灯及佩戴国徽、正气净化的应对；之后通过地图解析维多利亚港填海形成“长胃”形态及金紫荆广场这一“下手砂”如何改变输送中环的养分轨迹；最后实景勘察汇丰银行左闭右张的石狮（主官司多），辟谣网传中银刀砍汇丰、长江实业和事佬及汇丰大炮打中银等说法（角度至少偏30度、实对旁边“糖葫芦”建筑），并在结尾留下关于汽车左舵与右舵及左旋右旋关系的思考作业。"
+    },
+    {
+      "sha256": "f32d91bc02d385872225d6dc535ea063ab9d322dd91f6763800785966b8a0713",
+      "filename": "远离不干净的地方！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md"
+      ],
+      "summary": "实地勘察某商住一体大楼工作场地，指出其龙水脱出、地下暗堂架空桥、红色金刚经屏风及尖角切门等不良格局与KTV频繁被查的对应，并强调应远离气场混杂的商住一体环境。"
+    },
+    {
+      "sha256": "f76955f3387c1f74a54879012fc58bdecba49b631bfd9af98ea5e36f93c37655",
+      "filename": "选房，外〉内.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md"
+      ],
+      "summary": "北京风水师李清水带客户实地看房时，从窗外俯瞰分析房子外局的名堂、龙虎侧见水、水质清浊及高压电线困局对财运、业务和官非的影响。"
+    },
+    {
+      "sha256": "b097ec895f6a92416342c557820587c2634292f418ef97d00a41f4479b6e5a04",
+      "filename": "酒店还能这么看？.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md",
+        "core-principles-and-glossary.md",
+        "external-environment-and-site.md",
+        "doors-and-interior-layout.md",
+        "bedroom-items-and-decor.md"
+      ],
+      "summary": "本视频前半段实地解析上海某四星级酒店的风水布局：门前做凹字形（反弓）并与圆形涌泉跌水池（四方为凸）形成凹凸匹配，配合上财下库灯光、金灯地漏与地面银光体现聚财收水细节（并指出水池偏高、水声宜再小）；进门大堂内以黑色弧形木栏做出第三道凹线，配合手绘平面图阐明车流“送气”、水池“生气”、大门“纳气”、木栏“敛气”的四步气场联动；同时解答为何不开放正对十字路口的后门——引《葬经》指出其明堂窄且气散难聚，酒店通过锁闭后门、内设绿植遮挡及下沉扶梯导引零碎进气入地下化解隐患，并留下大堂天花板形状思考题与木饰面/客房门留白。后半段结合学习咨询截图，强调通过《葬经》《说文解字》及汉字源流（以“物”“牛”“坤”“玄牝”为例）领悟“象数理”与“以象遁数，以数明理”，批判盲目购买五帝钱、紫晶洞、八卦镜、葫芦等所谓风水摆件的行为。"
+    },
+    {
+      "sha256": "378b880770a1b1ad0d630b1489ef1ac38afabdc2b39218bd2ec57f7d9223ff94",
+      "filename": "重庆这个建筑形态，你能看懂吗.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "external-environment-and-site.md",
+        "business-dining-and-office.md",
+        "core-principles-and-glossary.md",
+        "bedroom-items-and-decor.md",
+        "special-scenarios-and-selection.md"
+      ],
+      "summary": "李清水在重庆进行多处实景建筑与商业风水的观察解析，最后在返程飞机上总结教学心法：1. 指出四周无靠、孤立高挑无挡风的高楼不宜购买（木秀于林风必摧之）；2. 在高处俯瞰城市外局，演示将二十四山、7+1卦（八卦）、四象逐步简化为阴阳两分，通过左右美丑、动静、空满直观给出租买决策；3. 解析街边火爆餐饮店的反弓水+停车场聚水+内高外低+护栏锁水成圈格局；4. 游览三峡博物馆与重庆人民大礼堂，赏析大礼堂左右环抱与右侧层叠拜堂水格局，并留问门口石狮子左张嘴右闭嘴的原因；5. 点评商业街繁杂壁画引发冲动消费但使人情绪不稳的特性，以及步行街右高左低行道树藏风聚气、形成人流“泥沙”正反馈的现象；6. 拆解广场入口一处高曝光商铺却门可罗雀的原因（左龙退、右侧层压、盘丝洞门头重压、绿植挡住喷泉）；7. 实拍所住酒店大堂（木椅、石雕、供台式收银台、龙墙金形山画、神龛柜、商业用皮沙发）与客房（实木包裹、合规格地台床、藏宝箱床头柜可加广锁、左旋睡眠）；8. 在飞机云海上引用《道德经》“为学日益，为道日损”并以俄罗斯方块消积木类比学习方法，同时预告4月最后周末北京朝阳两天线下课。"
+    },
+    {
+      "sha256": "b45e80f3a6c37b850415bcc5bc204545d934e183d49d1102fd8bf02fe108e923",
+      "filename": "金融公司选址，有什么讲究.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "business-dining-and-office.md"
+      ],
+      "summary": "北京山水师结合写字楼窗外实景讲解金融公司办公选址的外局环境讲究"
+    },
+    {
+      "sha256": "23e92cea528256f532c151461a6d490ce2ad2a5973f2d62cb70531feb2a1f4f3",
+      "filename": "门的重要度，从来都是NO1！.mp4",
+      "duplicate_aliases": [],
+      "school": "实景形家",
+      "teacher": "李清水",
+      "topics": [
+        "doors-and-interior-layout.md"
+      ],
+      "summary": "上班族与办公场景的风水实操指南：重点讲解上下班“龙门进、虎门出”的门向判别，并涵盖办公楼绿植趋避、桌面摆件及植物养护、以及工位风水课程核心思路。"
+    }
+  ]
+}
