@@ -1,12 +1,142 @@
 {
   "schema_version": 1,
   "description": "后台增量入库去重账本（日常看风水不加载，仅在新增视频提取前按 SHA256 去重）",
-  "total_unique_sources": 96,
+  "total_unique_sources": 140,
   "schools_summary": [
     {
       "school": "实景形家",
       "teacher": "李清水",
       "count": 96
+    },
+    {
+      "school": "台湾实景家装",
+      "teacher": "装潢小学堂/簡少年",
+      "count": 2
+    },
+    {
+      "school": "台湾实景",
+      "teacher": "Ailan",
+      "count": 3
+    },
+    {
+      "school": "台湾实景",
+      "teacher": "謝沅瑾",
+      "count": 2
+    },
+    {
+      "school": "台湾实景",
+      "teacher": "蔡上機",
+      "count": 1
+    },
+    {
+      "school": "现代阳宅",
+      "teacher": "林子玄",
+      "count": 2
+    },
+    {
+      "school": "台湾实景",
+      "teacher": "風水有關係",
+      "count": 1
+    },
+    {
+      "school": "现代八宅",
+      "teacher": "虎哥说风水",
+      "count": 1
+    },
+    {
+      "school": "港派实用",
+      "teacher": "苏民峰",
+      "count": 3
+    },
+    {
+      "school": "周易阳宅",
+      "teacher": "倪海厦",
+      "count": 7
+    },
+    {
+      "school": "八宅",
+      "teacher": "王释缘",
+      "count": 1
+    },
+    {
+      "school": "阳宅形家",
+      "teacher": "巽风堪舆研究中心",
+      "count": 1
+    },
+    {
+      "school": "传统理气形峦",
+      "teacher": "李双林",
+      "count": 6
+    },
+    {
+      "school": "港派实用",
+      "teacher": "陳定幫",
+      "count": 1
+    },
+    {
+      "school": "传统居家形家",
+      "teacher": "黄妤",
+      "count": 1
+    },
+    {
+      "school": "古法阳宅",
+      "teacher": "巨志远",
+      "count": 1
+    },
+    {
+      "school": "金玄文化/形家杂谈",
+      "teacher": "邢台贺师傅",
+      "count": 1
+    },
+    {
+      "school": "形峦综合",
+      "teacher": "大道至简",
+      "count": 1
+    },
+    {
+      "school": "实景纪实/民俗观察",
+      "teacher": "我是小小香",
+      "count": 1
+    },
+    {
+      "school": "台湾实景家装",
+      "teacher": "簡少年",
+      "count": 1
+    },
+    {
+      "school": "台湾阳宅形理兼室内设计",
+      "teacher": "余正任",
+      "count": 1
+    },
+    {
+      "school": "玄空实用",
+      "teacher": "Kent Lau",
+      "count": 1
+    },
+    {
+      "school": "河洛五行",
+      "teacher": "灵犀老师",
+      "count": 1
+    },
+    {
+      "school": "古法八宅/游年翻卦",
+      "teacher": "姜建朋",
+      "count": 1
+    },
+    {
+      "school": "金锁玉关",
+      "teacher": "禾丰",
+      "count": 1
+    },
+    {
+      "school": "金锁玉关",
+      "teacher": "黃恆堉",
+      "count": 1
+    },
+    {
+      "school": "金锁玉关",
+      "teacher": "走马阴阳",
+      "count": 1
     }
   ],
   "entries": [
@@ -1182,6 +1312,618 @@
         "doors-and-interior-layout.md"
       ],
       "summary": "上班族与办公场景的风水实操指南：重点讲解上下班“龙门进、虎门出”的门向判别，并涵盖办公楼绿植趋避、桌面摆件及植物养护、以及工位风水课程核心思路。"
+    },
+    {
+      "sha256": "ea5f9f6b8b9834c9054ae964311b2b6df7cabf2292275d8078bd0bd48e318172",
+      "filename": "batch01_都市厨卫与公寓化解/01_装潢小学堂_厨卫/【餐廚風水佈局要點】難怪你家裡的錢都留不住！餐廳、廚房風水有關係，冰箱等於財庫，沒藏好會大漏財！Ft. @iletyou888  ｜線上風水鑑定團｜裝潢小學堂 [b4Lqk1odzJQ].mp4",
+      "source_url": "https://www.youtube.com/watch?v=b4Lqk1odzJQ",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "台湾实景家装",
+      "teacher": "装潢小学堂/簡少年",
+      "topics": [
+        "doors-and-interior-layout.md",
+        "bedroom-items-and-decor.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "两个现代公寓在线平面风水鉴定案例：辨析大门对电梯（奔波局可借常出差化财）、顺门口贯通才算穿心煞 vs 横向压梁、不建议睡上下铺（上铺近梁忌睡）、无玄关用屏风/雾面玻璃与紧闭卧室不算真穿堂、餐厅邻储藏室防漏水发霉及对浴室挂帘、床头禁靠厕所或用书桌充靠山、结合九运调窗向东北/正西、卧室内不建议供神像。"
+    },
+    {
+      "sha256": "239499b3048167434bf582ab90c0a33a3801ff0013e4fcd4b715ec3e5d6634c6",
+      "filename": "batch01_都市厨卫与公寓化解/01_装潢小学堂_厨卫/廚房風水有關係！冰箱、水槽、爐灶怎麼設置有學問！廚房 5 大風水禁忌吉凶大破解，讓你家和氣又生財！Ft.@iletyou888 ｜風水課6｜裝潢小學堂 [4RLkzJnoao0].mp4",
+      "source_url": "https://www.youtube.com/watch?v=4RLkzJnoao0",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "台湾实景家装",
+      "teacher": "装潢小学堂/簡少年",
+      "topics": [
+        "doors-and-interior-layout.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "系统讲解厨房五大核心煞气及实景解法：水火煞（炉槽距不足45~60cm防交叉污染，加隔板/L或U型/增台面）、冰火煞（面火背冰箱改拉门藏冰箱）、梁压灶（移位/包梁/梁下吊柜）、厨风煞（灶后大窗关窗或贴黑卡点西德，后阳台极小窗减轻）、厨房对神明桌（改储藏柜缓冲或加隐藏门）。"
+    },
+    {
+      "sha256": "dd7045e6aac4790e9445539d886f79632e5dcbbe4dda8c9979b8dfde50994d4d",
+      "filename": "batch01_都市厨卫与公寓化解/02_台湾公寓高频化解/【廚房門對臥室門】#廚房風水#風水有關係#台灣妙妙妙#Ailan風水研究室 [WOD36rFJTyw].mp4",
+      "source_url": "https://www.youtube.com/watch?v=WOD36rFJTyw",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "台湾实景",
+      "teacher": "Ailan",
+      "topics": [
+        "bedroom-items-and-decor.md"
+      ],
+      "summary": "解析厨房门正对卧室门的“门对厨口，气躁肺痨”格局：燥热与油烟废气直冲卧房，主脾气暴躁、经常咳嗽气喘甚至诱发重大呼吸道疾病。"
+    },
+    {
+      "sha256": "e694238365ffccdeca1130758605ae08eeb7f6ce4ba9cf660e18557627e0bb4f",
+      "filename": "batch01_都市厨卫与公寓化解/02_台湾公寓高频化解/【臥室與廚房相鄰】-【房間風水】 #風水 #風水有關係II #Ailan風水研究室 [vdTmX_58pt0].mp4",
+      "source_url": "https://www.youtube.com/watch?v=vdTmX_58pt0",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "台湾实景",
+      "teacher": "Ailan",
+      "topics": [
+        "bedroom-items-and-decor.md"
+      ],
+      "summary": "解析卧室紧邻厨房的风水危害：灶火燥热油烟噪音致神经敏感、虚火旺、脾气暴躁及夫妻口角，最凶为床头紧靠瓦斯炉火墙面与床尾正对邻壁瓦斯炉。"
+    },
+    {
+      "sha256": "444ccf38b949df555e144eda134512dff97745ba6408f2dca1929efa9f27c30c",
+      "filename": "batch01_都市厨卫与公寓化解/02_台湾公寓高频化解/三門互通，口袋精空！比穿堂煞更嚴重的漏財風水！ [b6QzgE38v9Q].mp4",
+      "source_url": "https://www.youtube.com/watch?v=b6QzgE38v9Q",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "台湾实景",
+      "teacher": "Ailan",
+      "topics": [
+        "doors-and-interior-layout.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "解析室内三门或三门以上呈直线正对相通的“三门互通（玉镜：乌门三重莫相对）”，比普通穿堂更严重漏财散气且家人常在外奔波缺向心力；宜用屏风玄关阻断，空间受限处门挂五行天然水晶珠帘。"
+    },
+    {
+      "sha256": "52c7bc4a1aea20e1c50f081a1489fb638a258939f8eaa006998ec3d07b49dec1",
+      "filename": "batch01_都市厨卫与公寓化解/02_台湾公寓高频化解/幸福好沅瑾──玄關擺設開運法 [MkkyBcpYMz4].mp4",
+      "source_url": "https://www.youtube.com/watch?v=MkkyBcpYMz4",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "台湾实景",
+      "teacher": "謝沅瑾",
+      "topics": [
+        "doors-and-interior-layout.md"
+      ],
+      "summary": "以房屋拟人观解释门（嘴巴）、门外进气口（饭碗）与门内玄关（口腔）的关系，分享门口或玄关挂置六帝钱提升正气场与事业财运的实操口径（与形家不挂铜钱形成对照）。"
+    },
+    {
+      "sha256": "7f623f1f0eded2e34d3ff7a9e606c84dc9bb433e73ac61ec53a4d5b6de9c2119",
+      "filename": "batch01_都市厨卫与公寓化解/02_台湾公寓高频化解/擋形化煞妙招 好「簾」為您開運 2011⧸05⧸25 [SJ9KMJ-PS3g].mp4",
+      "source_url": "https://www.youtube.com/watch?v=SJ9KMJ-PS3g",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "台湾实景",
+      "teacher": "蔡上機",
+      "topics": [
+        "doors-and-interior-layout.md",
+        "bedroom-items-and-decor.md"
+      ],
+      "summary": "示范免敲墙用窗帘/门帘化解四种居家小煞：波浪状窗帘遮卧房压梁、直立/百叶帘修饰90度壁刀、过膝到底一整片实心帘遮挡“形外露”（房门直见床脚或厕所，区别于短帘与细珠帘）、书桌/梳妆台背后门冲设屏风或窗帘。"
+    },
+    {
+      "sha256": "35075e6a305fc8fd7383db3d2442151b4db0e86d73ff26967ed8e0976e328d1f",
+      "filename": "batch01_都市厨卫与公寓化解/02_台湾公寓高频化解/穿堂煞 ｜ 風水知識 (CC 繁⧸簡字幕) [KHemJLfsOW8].mp4",
+      "source_url": "https://www.youtube.com/watch?v=KHemJLfsOW8",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "现代阳宅",
+      "teacher": "林子玄",
+      "topics": [
+        "doors-and-interior-layout.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "剖析现代公寓穿堂煞成因（大门直穿后门或大片落地窗致沙发区吃不到生气）与三层化解实测：普通布帘纱帘无效、推荐实心且≥150~160公分屏风/玄关柜（严禁洞洞格栅/全透明玻璃/强透光毛玻璃，亦忌鞋柜旁再加拉门堵成死胡同）。"
+    },
+    {
+      "sha256": "f8af507ff9e50f8f4b28b431fbca4c4a63d6d1bbec5527ab5d9f9cd3c38bb8d7",
+      "filename": "batch01_都市厨卫与公寓化解/02_台湾公寓高频化解/門的風水禁忌-【風水!有關係-小教室】 [5-aXWVB_8Dk].mp4",
+      "source_url": "https://www.youtube.com/watch?v=5-aXWVB_8Dk",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "台湾实景",
+      "teacher": "風水有關係",
+      "topics": [
+        "doors-and-interior-layout.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "汤镇玮老师讲解居家两类常见门煞：两扇卧室门正对的“斗口煞”主家人口舌是非极多；同一墙面两门对称开启的“蝴蝶门”主烂桃花、家人各奔东西及感情离散。"
+    },
+    {
+      "sha256": "2daca2a60dd1d95196843947493a722322db411ad682c9b32b4869d1c589182c",
+      "filename": "batch01_都市厨卫与公寓化解/03_虎哥_八宅凶宅化解/阳宅风水12，五鬼宅、祸害宅、六煞宅及化解方法 [kAO4fZEaei4].mp4",
+      "source_url": "https://www.youtube.com/watch?v=kAO4fZEaei4",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "现代八宅",
+      "teacher": "虎哥说风水",
+      "topics": [
+        "doors-and-interior-layout.md",
+        "bedroom-items-and-decor.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "系统精讲八宅三凶星（五鬼廉贞火、祸害禄存土、六煞文曲水）的卦配、主事、临八卦各宫断语，以及锅灰50克装葫芦/午日午时门外引出五鬼、截路分房与干木泄六煞水等实操化解法。"
+    },
+    {
+      "sha256": "2706d62db732d53ac71405cf6e329ab6e78aa39b7157c8d0342e50ab1ebdd3d0",
+      "filename": "batch01_都市厨卫与公寓化解/04_苏民峰_港派家居化解/【化煞知多少？】每種煞氣該如何應對？讓蘇民鋒師傅同你解釋何謂遮,擋,化,鬥,避！｜#蘇民峰 #開壇 #玄學台 TVB [Y7rfs3BMY4o].mp4",
+      "source_url": "https://www.youtube.com/watch?v=Y7rfs3BMY4o",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "港派实用",
+      "teacher": "苏民峰",
+      "topics": [
+        "doors-and-interior-layout.md",
+        "bedroom-items-and-decor.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "讲解港派化煞五大总纲“遮、挡、化、斗、避”：窗帘遮光煞、细叶尖叶植物/大石挡外来冲射（明确区别大叶聚财 vs 细叶挡煞）、五行生克土制/木泄化室内桃花水、布局斗煞与大凶难改直接搬走避煞。"
+    },
+    {
+      "sha256": "996994b00bdf76f5665def9be44cf7c585974f38a97b7a1bc33c844d31a98521",
+      "filename": "batch01_都市厨卫与公寓化解/04_苏民峰_港派家居化解/【蘇師傅家居風水特輯】大門對正電梯如「開口煞」？青龍高、白虎低才是好風水？🚪｜蘇民峰教你如何一眼看穿屋外格局陷阱｜#蘇民峰 #開壇 #玄學台 TVB [Bd2LIa91uso].mp4",
+      "source_url": "https://www.youtube.com/watch?v=Bd2LIa91uso",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "港派实用",
+      "teacher": "苏民峰",
+      "topics": [
+        "doors-and-interior-layout.md"
+      ],
+      "summary": "逐项拆解住宅大门外走廊9类常见设施（电梯加速好坏、防烟门、垃圾房、反光铁闸/公用大镜门内摆遮挡植物、实墙水管、墙角、下行楼梯设屏风、极易忽略的电表房放水隔离、红色消防栓）及左青龙右白虎地理正源。"
+    },
+    {
+      "sha256": "d462f16dba3932b32ffe4f44ee2fd2fd1b253542ee23e7869c74dc834a90e3ee",
+      "filename": "batch01_都市厨卫与公寓化解/04_苏民峰_港派家居化解/【蘇師傅教你五行與器官】廚房廁所喺「五鬼位」易招病？蘇民峰揭開家居方位與器官神祕連結！🩺｜東南受沖損大腿？五行化病大法：靠音樂都能改善健康？🎶｜#蘇民峰 #開壇 #玄學台 TVB #家居風水 [43gTMz14NVU].mp4",
+      "source_url": "https://www.youtube.com/watch?v=43gTMz14NVU",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "港派实用",
+      "teacher": "苏民峰",
+      "topics": [
+        "doors-and-interior-layout.md",
+        "bedroom-items-and-decor.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "讲解八卦五行对应人体器官与疾病规律（含厨厕门水火交战及五鬼位厨厕并见患病破财）、九运前零正颠倒/上山下水释义，以及五鬼灶下摆黄纸加葫芦、财位大叶植物配钱箱、东北西南八白石局等实用补救法。"
+    },
+    {
+      "sha256": "87c004917c431dad6f02fe665ee311a523968bd1af0527b1f01928f2b373a4ce",
+      "filename": "batch02_户型八方定位与缺角/01_倪海厦_阳宅风水定位/倪海厦大师谈厕所风水，谈破财的房子风水 [quKV-cAwKJI].mp4",
+      "source_url": "https://www.youtube.com/watch?v=quKV-cAwKJI",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "周易阳宅",
+      "teacher": "倪海厦",
+      "topics": [
+        "floorplan-bagua-and-missing-corners.md"
+      ],
+      "summary": "讲解周易阳宅中厕所的取象逻辑与方位吉凶：厕所气浊主感情气氛不和及是非官司，排泄物取象黄金主冲走财。厕落东宫震位伤呼吸系统与皮肤毛孔，落西北乾位主官非及父破财；主张厕置无人带并重先期规划定神。"
+    },
+    {
+      "sha256": "a27745d2fb30a0b97302a8edb69fc7863326c1efb4005373a14c633bc666f7c7",
+      "filename": "batch02_户型八方定位与缺角/01_倪海厦_阳宅风水定位/倪海厦（易经阳宅位置千年不变，看看你家客厅，厨房在哪个方位，决定了你家老公孩子的命运） [0NOwXlUPhnk].mp4",
+      "source_url": "https://www.youtube.com/watch?v=0NOwXlUPhnk",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "周易阳宅",
+      "teacher": "倪海厦",
+      "topics": [
+        "floorplan-bagua-and-missing-corners.md",
+        "special-scenarios-and-selection.md"
+      ],
+      "summary": "阐述易经阳宅九宫立位千年不变之神，解析客厅取象客人落东宫主无子或长子外流、落西北主夫妻生离（常年驻外职业例外）；厨房取象刀落西北主死别、落东宫主长子夭折并可用东宫改卧房化解，兼论眉相左父右母与风水地理之别。"
+    },
+    {
+      "sha256": "54bbfc7b8e24dd1c44e80b6f3b71a4ad9f75e896638ae26f20f2b86d072c45ae",
+      "filename": "batch02_户型八方定位与缺角/01_倪海厦_阳宅风水定位/倪海廈 《天紀》重點版： 風水堪輿學 [iP5EBZWMfyY].mp4",
+      "source_url": "https://www.youtube.com/watch?v=iP5EBZWMfyY",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "周易阳宅",
+      "teacher": "倪海厦",
+      "topics": [
+        "external-environment-and-site.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "讲授周易堪舆《天纪》地理大法，涵盖三合三元取舍、中华三龙走势与立向必须背对来龙忌侧对铁律、寻龙点穴五要素与明堂水聚天心、朝山取穴上不过眼下不过心、罗经红点阳龙配阳向、官鬼星辨假穴，以及反对生基与白虎制煞斗法等易象理法。"
+    },
+    {
+      "sha256": "66340d4801170a0f86f005d0b57ffa7471409afa386412aeb1b2656bdd50c534",
+      "filename": "batch02_户型八方定位与缺角/02_缺角与中宫卫化解/【王釋緣老師講風水】【陽宅愛眾篇】評註69｜論截路分房化解缺角宅基｜住宅缺角風水解析與化解方法 [6NI62LtFkIQ].mp4",
+      "source_url": "https://www.youtube.com/watch?v=6NI62LtFkIQ",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "八宅",
+      "teacher": "王释缘",
+      "topics": [
+        "floorplan-bagua-and-missing-corners.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "结合《阳宅爱众篇》卷三图例与口诀，讲解八宅截路分房法化解缺角宅基（缺西北、东北、东南、西南及西北东南）的画法与大游年排盘，阐明各自立门户、吉星高大凶煞压低、厨厕压凶通关及现代独居公寓仅分主次太极的适用边界。"
+    },
+    {
+      "sha256": "1342340040fe809bdba247eed3528f73aa0a30d3e3ea637e36adf59af2c7b967",
+      "filename": "batch02_户型八方定位与缺角/02_缺角与中宫卫化解/房屋中宮三忌 #風水 #財運 #命運 #樓梯  #廚房 #廁所 #漏財 [_54eOgiEG-w].mp4",
+      "source_url": "https://www.youtube.com/watch?v=_54eOgiEG-w",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "阳宅形家",
+      "teacher": "巽风堪舆研究中心",
+      "topics": [
+        "floorplan-bagua-and-missing-corners.md",
+        "doors-and-interior-layout.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "以九宫格定位阐明房屋中宫作为家宅心脏与气场启动点的核心作用，系统剖析楼梯（意外劳碌关节病）、厨房（火烧心伤心胃破财）、厕所（排污聚秽伤心血管漏财）入中宫的房屋中宫三忌，强调难用软装化解宜购前避坑或装潢移改。"
+    },
+    {
+      "sha256": "4d215c7924bbc7e8872b738b36a68e39278c65efadafd20aa0609ca70f603915",
+      "filename": "batch02_户型八方定位与缺角/02_缺角与中宫卫化解/李双林风水视频第289集 阳宅风水户型图如何寻找太极点 #李双林 #风水 #易经 #堪舆 [1ozczwTV1aA].mp4",
+      "source_url": "https://www.youtube.com/watch?v=1ozczwTV1aA",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "传统理气形峦",
+      "teacher": "李双林",
+      "topics": [
+        "floorplan-bagua-and-missing-corners.md",
+        "doors-and-interior-layout.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "系统讲解阳宅户型图寻找太极点的方法，阐明大/小太极点层级与“少切多补、四舍五入”修整凸出阳台或缺角画框法，示范对角线定心及门中心、炉灶、马桶、床、沙发定点采数法，并梳理水火同位断语与阳宅三要门一灶二房三调整权重。"
+    },
+    {
+      "sha256": "eb03bc1eba9c01969a64e3ccc46cfe3071da2e9e2dc4d8fb635bffd2c2a01583",
+      "filename": "batch02_户型八方定位与缺角/02_缺角与中宫卫化解/為什麼廁所在房子中央不好 ｜ 風水喜忌 [R6ywSdvNcwk].mp4",
+      "source_url": "https://www.youtube.com/watch?v=R6ywSdvNcwk",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "现代阳宅",
+      "teacher": "林子玄",
+      "topics": [
+        "floorplan-bagua-and-missing-corners.md",
+        "doors-and-interior-layout.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "剖析住宅中宫厕所无直通室外窗户致臭气与淋浴湿气向客厅起居区扩散的不利成因，提出抽风机排风管直通屋外、双卫将洗澡分流至有窗次卫，以及摆植物与粗盐保持整洁干燥的现代化降害方案。"
+    },
+    {
+      "sha256": "b653cb17768c5dbcebf20568cdb2b0ac5d894459a6678bf83cada8f702b1d178",
+      "filename": "batch02_户型八方定位与缺角/02_缺角与中宫卫化解/超實用家居風水教學｜屋企有缺角 影響運勢+健康｜西北方缺角 不利生意｜教你擺風水物件化解！｜住宅風水｜陳定幫 Clement Chan (中文字幕） [z-ci20jpaVY].mp4",
+      "source_url": "https://www.youtube.com/watch?v=z-ci20jpaVY",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "港派实用",
+      "teacher": "陳定幫",
+      "topics": [
+        "floorplan-bagua-and-missing-corners.md"
+      ],
+      "summary": "讲解九宫格比例法判别缺角（缺10%~20%及钻石斜切皆算）与按现居家庭及职场角色映射人物的原则，系统拆解八方位缺角对家庭成员、器官健康与事业运势的影响，并给出各方位五行材质、卦牌、植物及人物意象物补角法与镜子攀藤禁忌。"
+    },
+    {
+      "sha256": "a714a4d7d939d58dd2af3289682f7e2a1833a5db81bef48b1e61519e736ccb74",
+      "filename": "batch03_农村自建房与院落水法/01_农村自建房与院落太极/【庭院風水】前不栽桑後不栽柳，​​​​​​院中不栽鬼拍手，你財來財去 怪誰？風水？ [8QU3iOjxyVU].mp4",
+      "source_url": "https://www.youtube.com/watch?v=8QU3iOjxyVU",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "传统居家形家",
+      "teacher": "黄妤",
+      "topics": [
+        "rural-house-and-courtyard.md"
+      ],
+      "summary": "解析庭院植树核心宜忌与“前不栽桑、后不栽柳、院中不栽鬼拍手”民俗形煞机理，推荐前院发财树石榴、后院松柏并忌门前枯树及东北西南种树；同时详解假山（忌前院宜玄武/东北旺丁）、水池圆弧向内聚水、后院下坡化煞与围墙限高1.5米准则。"
+    },
+    {
+      "sha256": "d852f022ff7db0322ea3b29e1b1501af451c74b6b144b678554945e8a61494b0",
+      "filename": "batch03_农村自建房与院落水法/01_农村自建房与院落太极/【风水篇】阳宅最怕看错太极！全院怎么定阴阳，大门怎么定五行，一次讲透 [BipyPWsEszc].mp4",
+      "source_url": "https://www.youtube.com/watch?v=BipyPWsEszc",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "古法阳宅",
+      "teacher": "巨志远",
+      "topics": [
+        "rural-house-and-courtyard.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "详解古法四合宅立于主房朝院看视角下的全院阴阳定位与大门五行判法：指出左右配房开门忌对称（防二阳无阴凶局，应一上一下错开化兑阴震阳），确立上纯阳、下纯阴、左阳藏阴、右阴藏阳套宫体系，并以风道分界与门向界定大门纳气五行。"
+    },
+    {
+      "sha256": "da6c12f3564c98f34a4d99c63f53fefd64f737098d68e675772cf1c299599dc9",
+      "filename": "batch03_农村自建房与院落水法/01_农村自建房与院落太极/农村住宅大门风水禁忌——邢台风水师贺师傅 [QT7iCPs42j0].mp4",
+      "source_url": "https://www.youtube.com/watch?v=QT7iCPs42j0",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "金玄文化/形家杂谈",
+      "teacher": "邢台贺师傅",
+      "topics": [
+        "rural-house-and-courtyard.md",
+        "doors-and-interior-layout.md"
+      ],
+      "summary": "讲解农村住宅大门风水七大禁忌，涵盖门口脏乱、门对墓地阴重阳冲、门冲厨房漏财、大门卧室一线门冲、门对死胡同气滞、门对屋脊飞檐尖角种树遮挡或改门，以及透明/半透明玻璃门犯泄字诀须在门下方贴隔热膜化解。"
+    },
+    {
+      "sha256": "1de97489f68707e4f0cdc1926dd049b6992ee0a2b1201109d41fa10a56f7730c",
+      "filename": "batch03_农村自建房与院落水法/01_农村自建房与院落太极/大道至简，农村自建房风水规划 [U6GLeJHyeME].mp4",
+      "source_url": "https://www.youtube.com/watch?v=U6GLeJHyeME",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "形峦综合",
+      "teacher": "大道至简",
+      "topics": [
+        "rural-house-and-courtyard.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "系统讲解农村自建房外局与内局规划：外局防邻里尖角、明枪暗箭路冲、避鱼塘与双塘哭池、坟山与砍肩煞及挖出荒坟四角各埋6枚乾隆通宝三重金泄土煞法；内局详述四合院高一寸为山、单数步梯、西北乾位及多层楼房忌一楼设卧与房大人少死位。"
+    },
+    {
+      "sha256": "688e5f55982ff5aaecdf4332b01fd43ce611442d5c304f97aa0133e548f2ff5b",
+      "filename": "batch03_农村自建房与院落水法/02_农村实景避坑_坟墓与选房/实拍湖北农村，房子前面就是坟墓，这样的房子给你10万敢住吗？ [zcnhxj3J_oA].mp4",
+      "source_url": "https://www.youtube.com/watch?v=zcnhxj3J_oA",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "实景纪实/民俗观察",
+      "teacher": "我是小小香",
+      "topics": [
+        "rural-house-and-courtyard.md"
+      ],
+      "summary": "实地探访湖北农村老台子片区宅前屋后紧邻多座宝塔状坟墓的实景环境，对比江西集中山葬民俗差异，记录当地老宅因门前见墓带来强烈心理畏惧感、普遍空置且村民多外迁临路另建新房的现实避让状况。"
+    },
+    {
+      "sha256": "de0b719cc5faf59d7865346dc5282522e5aca2006fc609ed4b6a53490af916e5",
+      "filename": "batch03_农村自建房与院落水法/02_农村实景避坑_坟墓与选房/李双林风水视频第367集 农村住宅要具备哪些因素才算好（一） #李双林 #风水 #易经 #堪舆 [1gYl0nP6aaE].mp4",
+      "source_url": "https://www.youtube.com/watch?v=1gYl0nP6aaE",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "传统理气形峦",
+      "teacher": "李双林",
+      "topics": [
+        "rural-house-and-courtyard.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "讲解农村独栋住宅外局砂水专应一家的强影响力，说明翻建老宅可借祖辈居住顺逆印证基地并重立向，并结合板书图解阐释选址口诀“富住弯、穷住边、咀上住的没人烟”，指出忌建山脊、来小去大边地及绝嗣山嘴。"
+    },
+    {
+      "sha256": "d48a24721b30be2b184831c8e443ad81107fccce095a9b881a27b9db4cbbd6c3",
+      "filename": "batch03_农村自建房与院落水法/02_农村实景避坑_坟墓与选房/李双林风水视频第368集 农村住宅要具备哪些因素才算好（二） #李双林 #风水 #易经 #堪舆 [Vp6OoJ5J_Eg].mp4",
+      "source_url": "https://www.youtube.com/watch?v=Vp6OoJ5J_Eg",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "传统理气形峦",
+      "teacher": "李双林",
+      "topics": [
+        "rural-house-and-courtyard.md"
+      ],
+      "summary": "续讲农村好宅修建的立向、内布局与择日三大环节：强调形峦如肉体、立向如灵魂且须兼顾砂水，同步定位厨房灶台（来水）、六畜方、按家人角色定方位的卧室、厕所（去水）与堂屋居中，并指出动土、上梁、入宅择日三要及土地环境边界。"
+    },
+    {
+      "sha256": "48cc72b1ca5665f97426f242525b1e478b671e873ef636f8b5720c27dd81b95b",
+      "filename": "batch03_农村自建房与院落水法/03_李双林_开门户型与十二长生水法/李双林风水视频第136集 如何正确的看阳宅风水 #李双林 #风水 #易经 #堪舆 mp4 [EEfL1QIXFfg].mp4",
+      "source_url": "https://www.youtube.com/watch?v=EEfL1QIXFfg",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "传统理气形峦",
+      "teacher": "李双林",
+      "topics": [
+        "rural-house-and-courtyard.md",
+        "floorplan-bagua-and-missing-corners.md"
+      ],
+      "summary": "系统讲授看阳宅风水的总纲与流程：重申理论占八成与以人为本原则，确立先外环境（高砂低水包括路、罗盘测向）后内环境（户型图门房灶神位与外内气口路线）之顺序，阐明以床立极观八方并须结合居住者年龄与职业精准断事。"
+    },
+    {
+      "sha256": "bf470d3ce49da2bdfeed4887b45c26fb5090e836939e9ec6a1a2a2a848583799",
+      "filename": "batch03_农村自建房与院落水法/03_李双林_开门户型与十二长生水法/李双林风水视频第309集 十二长生水法的运用方法 #李双林 #风水 #易经 #堪舆 [wQG9UjMqY9Q].mp4",
+      "source_url": "https://www.youtube.com/watch?v=wQG9UjMqY9Q",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "传统理气形峦",
+      "teacher": "李双林",
+      "topics": [
+        "rural-house-and-courtyard.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "讲解正五行向上十二长生水法，涵盖正五行及四维卦起长生表、二十四山阳顺阴逆、地盘定向天盘双山纳水及癸山丁向全例，析述临官等来水吉位、衰死墓绝去水与反局凶断，及阳宅滴水处七步下罗盘与肉眼定来去水实操边界。"
+    },
+    {
+      "sha256": "6f77faa40943ea63c712f987b3e259de5168c60fb10711c6d86713aa8704f554",
+      "filename": "batch03_农村自建房与院落水法/03_李双林_开门户型与十二长生水法/李双林风水视频第377集 住房如何开门风水才最好 #李双林 #风水 #易经 #堪舆 [Gq7ZXCUiP94].mp4",
+      "source_url": "https://www.youtube.com/watch?v=Gq7ZXCUiP94",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "传统理气形峦",
+      "teacher": "李双林",
+      "topics": [
+        "rural-house-and-courtyard.md",
+        "doors-and-interior-layout.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "讲解阳宅开门选址与“旺不改门”铁律，以八运卯山酉向盘解析选旺方须精至一山15度及天元龙一卦纯清选乾门、双八到向山水限制，并介绍修围墙改第一门、门宅比例忌整墙卷帘门及二五四绿九七下水等凶方避忌。"
+    },
+    {
+      "sha256": "6f9a8f1d01e64298ec8f6a91a2c2e5820abe06dfc0e88f12c09a658a78647e89",
+      "filename": "batch02_户型八方定位与缺角/01_倪海厦_阳宅风水定位/倪海厦：阳宅风水定位（全四讲）.mp4",
+      "source_url": "https://www.bilibili.com/video/BV1bJ4m1N7RF?p=1",
+      "platform": "bilibili",
+      "duplicate_aliases": [
+        "batch02_户型八方定位与缺角/01_倪海厦_阳宅风水定位/阳宅风水定位三_哔哩哔哩_bilibili .mp4"
+      ],
+      "school": "周易阳宅",
+      "teacher": "倪海厦",
+      "topics": [
+        "floorplan-bagua-and-missing-corners.md"
+      ],
+      "summary": "以洛书九宫（上南下北、左东右西）与易卦三爻由下而上为基石，确立后天八卦九宫家庭成员定位及名位不符六十四卦断语（如归妹、小畜、明夷、噬嗑等），并详述按九宫南北分界与东北东墙床位例外决定生男生女及无宫不孕之理。"
+    },
+    {
+      "sha256": "480858f1cbf7f4a7093abdc01aeba7ccc62933d9b3489b1ebd4f127eeea488ff",
+      "filename": "batch02_户型八方定位与缺角/01_倪海厦_阳宅风水定位/阳宅风水定位二_哔哩哔哩_bilibili .mp4",
+      "source_url": "https://www.bilibili.com/video/BV1bJ4m1N7RF?p=2",
+      "platform": "bilibili",
+      "duplicate_aliases": [],
+      "school": "周易阳宅",
+      "teacher": "倪海厦",
+      "topics": [
+        "floorplan-bagua-and-missing-corners.md",
+        "special-scenarios-and-selection.md"
+      ],
+      "summary": "阐述天命、地理、人事三才各占三分之一以地加人胜天命的改运原则，界定卧房、厕所、厨房与客厅在宅图中的取象断法及夫妻地天泰、天地否卦位，并传授望气色辨五脏病色与灾色及用十二地支十天干推算危日避险之法。"
+    },
+    {
+      "sha256": "828d8dc45c7e5f36e0c9652b8cd0dbca6231205eba5bdb065906bad875fffc4c",
+      "filename": "batch02_户型八方定位与缺角/01_倪海厦_阳宅风水定位/阳宅风水定位四_哔哩哔哩_bilibili.mp4",
+      "source_url": "https://www.bilibili.com/video/BV1bJ4m1N7RF?p=4",
+      "platform": "bilibili",
+      "duplicate_aliases": [],
+      "school": "周易阳宅",
+      "teacher": "倪海厦",
+      "topics": [
+        "floorplan-bagua-and-missing-corners.md"
+      ],
+      "summary": "详述周易阳宅实操：南半球东西不变南北对调；医馆天医方以门向为外卦、坐位为内卦选吉（含兑泽与斜偏巽风八分图）；演示罗盘户外先测与红点平行对针法，及二十四山夹缝置厨厕、四女五男往前补位规则。"
+    },
+    {
+      "sha256": "cd7b10d7560741e96f7d462ba2fc7e9d486bb5e32e57e8618a751a7aed1a9ea0",
+      "filename": "batch04_卫星图外局_金锁玉关与九运高楼/01_卫星图外局与选区域/(48) 買房租房挑這就對了！Google Map就能找的四個好風水【命運設計系#88】命理大師 簡少年 - YouTube.mp4",
+      "source_url": "https://www.youtube.com/watch?v=H37lxEyKrhI",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "台湾实景家装",
+      "teacher": "簡少年",
+      "topics": [
+        "map-jinsuo-and-period9-highrise.md",
+        "external-environment-and-site.md"
+      ],
+      "summary": "讲解利用Google Map结合窗外实景挑选租房与买房好风水，提出玉带环腰、龙虎环抱、一望无际（公园第一排越矮越好纳地气）、近山远山四大地形特征及看山高不过眉低不过胸原则，并补充起家厝承袭忌搬迁与周边建高楼破局边界。"
+    },
+    {
+      "sha256": "18c3f42b69fe3f018b6ad7392ec74b8818072e52c138657275bbdaeebf0be15c",
+      "filename": "batch04_卫星图外局_金锁玉关与九运高楼/01_卫星图外局与选区域/謝沅瑾《買房也要看風水！選區域、挑座向、避煞氣》.mp4",
+      "source_url": "https://www.youtube.com/watch?v=zKIm8xIE1Y8",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "台湾实景",
+      "teacher": "謝沅瑾",
+      "topics": [
+        "map-jinsuo-and-period9-highrise.md"
+      ],
+      "summary": "讲解自购屋先选区域、次看座向、再挑一六水二七火楼层三顺位原则与透天厝孝亲房配置，传授进门斜对角租屋以柜或墙色美耐板配纸黏土遮挡、小宅进门不见灶与餐桌、十二铜板配水晶聚宝盆及吉位保持干净断舍离法则。"
+    },
+    {
+      "sha256": "6c59131a551455e8043623a2c66f72af1075023ccb6947e2128a294e1062acf0",
+      "filename": "batch04_卫星图外局_金锁玉关与九运高楼/02_九运选房_高楼坐向与楼层五行/人生有易思《你住的大樓「坐向」看錯了嗎？決定財運的關鍵在「窗外」》.mp4",
+      "source_url": "https://www.youtube.com/watch?v=-i-xSFO2jbE",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "台湾阳宅形理兼室内设计",
+      "teacher": "余正任",
+      "topics": [
+        "map-jinsuo-and-period9-highrise.md",
+        "external-environment-and-site.md"
+      ],
+      "summary": "解析现代集合式大楼应以客厅最大采光面而非一楼大堂或入户小门定坐向，阐明外局占七成内局占三成及同栋高低楼层共享外局法则，详述3米防火巷与6米巷明堂门槛、水路七级分级、反弓判定、四兽动静及壁刀正统石敢当化解法。"
+    },
+    {
+      "sha256": "b4550968e31cf37845c682ec404528c30e77e209ddf6aeddca0c9b1dbfede2e6",
+      "filename": "batch04_卫星图外局_金锁玉关与九运高楼/02_九运选房_高楼坐向与楼层五行/Kent Lau《3招教你挑选九运好风水的房子》.mp4",
+      "source_url": "https://www.youtube.com/watch?v=si1zacPqceo",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "玄空实用",
+      "teacher": "Kent Lau",
+      "topics": [
+        "map-jinsuo-and-period9-highrise.md",
+        "external-environment-and-site.md"
+      ],
+      "summary": "分享下元九运快速初筛好房三招及加分项：南部宜见真山高地且无电讯塔高压线煞物，北部及东南宜见湖泊池塘等水且肉眼可见效果最佳；避开西北、西、南、东北见水，并规避三角形、L型、U型及缺南角户型。"
+    },
+    {
+      "sha256": "ffc1dc2b831d0e9070dbb040c4d60c86883435cc312de6aff8fa949d0d74056f",
+      "filename": "batch04_卫星图外局_金锁玉关与九运高楼/02_九运选房_高楼坐向与楼层五行/(48) 水木火土金，数字五行源于上古河图，教你正确选择适合你的楼层 - YouTube.mp4",
+      "source_url": "https://www.youtube.com/watch?v=tOZowBzwqkE",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "河洛五行",
+      "teacher": "灵犀老师",
+      "topics": [
+        "map-jinsuo-and-period9-highrise.md"
+      ],
+      "summary": "以《河图》天一生水地六成之等五组生数成数口诀与水木火土金相生流转为核心，将数字尾数一六水、二七火、三八木、四九金、五十土对应楼层选择，并明确按个人八字喜用神或五行所缺直接匹配同五行尾数楼层。"
+    },
+    {
+      "sha256": "cd5b144eef4939b1a470264bf1ff5d797596773e8f14901ca78849b62c9f3a8d",
+      "filename": "batch04_卫星图外局_金锁玉关与九运高楼/02_九运选房_高楼坐向与楼层五行/姜建朋《小区楼房，哪层才是适合自己的优质楼层？》.mp4",
+      "source_url": "https://www.youtube.com/watch?v=NCIRplafN4U",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "古法八宅/游年翻卦",
+      "teacher": "姜建朋",
+      "topics": [
+        "map-jinsuo-and-period9-highrise.md"
+      ],
+      "summary": "批判仅凭河图数字尾数五行生克选楼层的千篇一律做法，提出结合静动变化宅总层数、坐向与单元门方位，依古法八宅游年歌诀以大门起伏位定向上九星，再按五行相生逐层上排吉凶星选出优质楼层与三进四合院主房规则。"
+    },
+    {
+      "sha256": "8335938dd53f43a8dcb6ccabe0e0420d80f8d625d47158d16429f1001e039848",
+      "filename": "batch04_卫星图外局_金锁玉关与九运高楼/03_金锁玉关_过路阴阳砂水/(48) 流传自宫廷的秘术—金锁玉关，禾丰老师由繁入简为您开启风水之门 - YouTube.mp4",
+      "source_url": "https://www.youtube.com/watch?v=bsG70qfSq88",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "金锁玉关",
+      "teacher": "禾丰",
+      "topics": [
+        "map-jinsuo-and-period9-highrise.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "讲授金锁玉关（过路阴阳）基础导论，阐释简单、约九成准度、断流年与反断风水三大特点及反断案例，提出阴阳、五行、天干、地支、八卦、砂水六大框架，并详述地天泰天地否与相对阴阳观及五行相生相克理解记忆法。"
+    },
+    {
+      "sha256": "a2f9496da439d62eace16a0a914d665c25c5f9a7e8cb28d45034452536224314",
+      "filename": "batch02_户型八方定位与缺角/01_倪海厦_阳宅风水定位/阳宅风水定位三_哔哩哔哩_bilibili (1).mp4",
+      "source_url": "https://www.bilibili.com/video/BV1bJ4m1N7RF?p=3",
+      "platform": "bilibili",
+      "duplicate_aliases": [],
+      "school": "周易阳宅",
+      "teacher": "倪海厦",
+      "topics": [
+        "floorplan-bagua-and-missing-corners.md",
+        "special-scenarios-and-selection.md"
+      ],
+      "summary": "倪海厦阳宅第三讲系统讲授灾色与病色辨识、六壬神课三指六神掌诀定灾发时辰，结合十天干五行与十二地支方盘土水生克，以天山遁足向水位及丑未睡姿调时避灾，并以农夫四合院与三代同堂图解名位相等及风地观、风山渐调位实操。"
+    },
+    {
+      "sha256": "ad64b72886aa2ad16e41f35eac1b0ec38aca1bee74bfd9440aa689c1c14259bb",
+      "filename": "batch04_卫星图外局_金锁玉关与九运高楼/03_金锁玉关_过路阴阳砂水/一次學會六大派系陽宅學教學課程-金鎖玉關篇_480p.mp4",
+      "source_url": "https://www.youtube.com/watch?v=YBc47XTsks8",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "金锁玉关",
+      "teacher": "黃恆堉",
+      "topics": [
+        "map-jinsuo-and-period9-highrise.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "本节由黃恆堉讲授金锁玉关（过路阴阳）阳宅直断法：明确水（马路、河流）与砂（山、高大物）界定、罗盘中心点测量规则，确立一二三四宜砂、六七八九宜水总纲及先后天八卦房份人物对应，并结合图解详述坎卦（壬、子、癸）水法口诀、白话断验与实战注意事项。"
+    },
+    {
+      "sha256": "741df8825037e8c241c9d15741f11ca845e2fa0d7189c6a74841633bafbde4da",
+      "filename": "batch04_卫星图外局_金锁玉关与九运高楼/03_金锁玉关_过路阴阳砂水/14：本命位解析（砂水及内外局要点） - 走马阴阳金锁玉关风水课程_480p.mp4",
+      "source_url": "https://www.youtube.com/watch?v=YodV6_iXsgo",
+      "platform": "youtube",
+      "duplicate_aliases": [],
+      "school": "金锁玉关",
+      "teacher": "走马阴阳",
+      "topics": [
+        "map-jinsuo-and-period9-highrise.md",
+        "core-principles-and-glossary.md"
+      ],
+      "summary": "本课先讲以玄空“二八合十”及五行金泄土法用八枚或六枚铜钱替代五帝钱化解二黑病符星；继而系统讲授本命位（年命生肖）与八卦二十四山的对应定位，及内局忌缺（缺角/开门/落地窗）与砂水反卦、外局城乡冲煞与坑陷、对宫关系的断法与选房优先级。"
     }
   ]
 }
